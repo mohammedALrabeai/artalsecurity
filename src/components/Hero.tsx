@@ -129,9 +129,15 @@ export function Hero() {
       id="home"
       className="relative pt-20 min-h-screen flex items-center overflow-hidden"
     >
-      {/* Preload the LCP hero image for faster Largest Contentful Paint */}
+      {/* Preload the LCP hero image (responsive) for faster Largest Contentful Paint */}
       <Head>
-        <link rel="preload" as="image" href="/images/artal_security3.webp" />
+        <link
+          rel="preload"
+          as="image"
+          href="/images/artal_security3.webp"
+          imageSrcSet="/images/artal_security3-800.webp 800w, /images/artal_security3.webp 1600w"
+          imageSizes="100vw"
+        />
       </Head>
       {/* Background Images with Smooth Transition */}
       <div className="absolute inset-0 z-0">
@@ -147,6 +153,8 @@ export function Hero() {
           >
             <img
               src={image}
+              srcSet={`${image.replace('.webp', '-800.webp')} 800w, ${image} 1600w`}
+              sizes="100vw"
               alt={imageAlts[index] ?? imageAlts[0]}
               className="w-full h-full object-cover"
               loading={index === 0 ? "eager" : "lazy"}
