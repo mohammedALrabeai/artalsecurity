@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { useState, useEffect } from "react";
+import { Head } from "vite-react-ssg";
 import { QuoteButton } from "./QuoteButton";
 import { STATS } from "../data/settings";
 
@@ -53,19 +54,19 @@ export function Hero() {
   // Background images array
   // صور مُضمّنة في المستودع (public/images) ومُحسّنة — تعمل من أي استضافة (Cloudflare/هوستنجر)
   const backgroundImages = [
-    "/images/artal_security3.jpg",
-    "/images/artal_security6.jpg",
-    "/images/artal_security7.jpg",
-    "/images/artal_security9.jpg",
-    "/images/artal_security10.jpg",
-    "/images/artal_security12.jpg",
-    "/images/artal_security15.jpg",
-    "/images/artal_security18.jpg",
-    "/images/artal_security21.jpg",
-    "/images/artal_security2.jpg",
-    "/images/artal_security4.jpg",
-    "/images/artal_security5.jpg",
-    "/images/artal_security8.jpg",
+    "/images/artal_security3.webp",
+    "/images/artal_security6.webp",
+    "/images/artal_security7.webp",
+    "/images/artal_security9.webp",
+    "/images/artal_security10.webp",
+    "/images/artal_security12.webp",
+    "/images/artal_security15.webp",
+    "/images/artal_security18.webp",
+    "/images/artal_security21.webp",
+    "/images/artal_security2.webp",
+    "/images/artal_security4.webp",
+    "/images/artal_security5.webp",
+    "/images/artal_security8.webp",
   ];
 
   // نصوص بديلة وصفية بلغتين (سيو الصور + الوصول) — متنوّعة لكل صورة
@@ -128,6 +129,10 @@ export function Hero() {
       id="home"
       className="relative pt-20 min-h-screen flex items-center overflow-hidden"
     >
+      {/* Preload the LCP hero image for faster Largest Contentful Paint */}
+      <Head>
+        <link rel="preload" as="image" href="/images/artal_security3.webp" />
+      </Head>
       {/* Background Images with Smooth Transition */}
       <div className="absolute inset-0 z-0">
         {backgroundImages.map((image, index) => (
