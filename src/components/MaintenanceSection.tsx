@@ -29,7 +29,7 @@ export function MaintenanceSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+          <div className="inline-block bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
             {t('maintenance.badge')}
           </div>
           <h2 className="text-4xl text-gray-900 mb-4">{t('maintenance.title')}</h2>
@@ -43,7 +43,7 @@ export function MaintenanceSection() {
           <div>
             <div className="flex items-start gap-4 mb-8">
               <div className="flex-shrink-0">
-                <div className="w-14 h-14 bg-[#EFB621] rounded-xl flex items-center justify-center">
+                <div className="w-14 h-14 bg-[#B78B4E] rounded-xl flex items-center justify-center">
                   <Wrench className="w-7 h-7 text-white" />
                 </div>
               </div>
@@ -62,8 +62,8 @@ export function MaintenanceSection() {
                   key={index}
                   className="flex items-center gap-4 p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
                 >
-                  <div className="flex-shrink-0 w-10 h-10 bg-[#EFB621]/10 rounded-lg flex items-center justify-center">
-                    <Camera className="w-5 h-5 text-[#EFB621]" />
+                  <div className="flex-shrink-0 w-10 h-10 bg-[#B78B4E]/10 rounded-lg flex items-center justify-center">
+                    <Camera className="w-5 h-5 text-[#B78B4E]" />
                   </div>
                   <div>
                     <h4 className="text-gray-900 mb-1">{service.title}</h4>

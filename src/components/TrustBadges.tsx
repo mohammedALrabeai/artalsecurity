@@ -11,7 +11,7 @@ export function TrustBadges() {
       icon: Shield,
       title: language === 'ar' ? 'مرخّص رسمياً' : 'Officially Licensed',
       desc: language === 'ar' ? 'ترخيص رقم 361' : 'License No. 361',
-      color: 'from-[#EFB621] to-[#d9a41d]',
+      color: 'from-[#B78B4E] to-[#96703B]',
     },
     {
       icon: Award,

@@ -18,9 +18,9 @@ export function VideoSection() {
         {/* Header */}
         <ScrollReveal direction="up">
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 bg-[#EFB621]/10 px-4 py-2 rounded-full mb-4">
-              <Play className="w-4 h-4 text-[#EFB621]" />
-              <span className="text-sm text-[#EFB621]">
+            <div className="inline-flex items-center gap-2 bg-[#B78B4E]/10 px-4 py-2 rounded-full mb-4">
+              <Play className="w-4 h-4 text-[#B78B4E]" />
+              <span className="text-sm text-[#B78B4E]">
                 {language === 'ar' ? 'شاهد الفيديو' : 'Watch Video'}
               </span>
             </div>
@@ -43,7 +43,7 @@ export function VideoSection() {
               {!isPlaying ? (
                 <div className="relative w-full h-full bg-gradient-to-br from-gray-900 to-gray-800">
                   {/* Placeholder Image - Replace with actual thumbnail */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-[#EFB621]/20 to-transparent flex items-center justify-center">
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#B78B4E]/20 to-transparent flex items-center justify-center">
                     <div className="text-center">
                       <div className="text-6xl mb-4">🎬</div>
                       <h3 className="text-2xl text-white mb-2">
@@ -63,14 +63,14 @@ export function VideoSection() {
                     <div className="relative">
                       {/* Pulse Rings */}
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="w-32 h-32 bg-[#EFB621] rounded-full animate-ping opacity-20" />
+                        <div className="w-32 h-32 bg-[#B78B4E] rounded-full animate-ping opacity-20" />
                       </div>
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="w-32 h-32 bg-[#EFB621] rounded-full animate-ping opacity-30" style={{ animationDelay: '0.5s' }} />
+                        <div className="w-32 h-32 bg-[#B78B4E] rounded-full animate-ping opacity-30" style={{ animationDelay: '0.5s' }} />
                       </div>
 
                       {/* Play Button */}
-                      <div className="relative w-24 h-24 bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-full flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform duration-300">
+                      <div className="relative w-24 h-24 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-full flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform duration-300">
                         <Play className="w-10 h-10 text-white ml-1" fill="white" />
                       </div>
                     </div>

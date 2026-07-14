@@ -43,7 +43,7 @@ export function OperationsControlSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+          <div className="inline-block bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
             {t('operations.badge')}
           </div>
           <h2 className="text-4xl text-gray-900 mb-4">{t('operations.title')}</h2>
@@ -80,7 +80,7 @@ export function OperationsControlSection() {
             <div className="space-y-4">
               {features.slice(0, 3).map((feature, index) => (
                 <div key={index} className="flex gap-4 items-start">
-                  <div className="flex-shrink-0 w-10 h-10 bg-[#EFB621] rounded-lg flex items-center justify-center">
+                  <div className="flex-shrink-0 w-10 h-10 bg-[#B78B4E] rounded-lg flex items-center justify-center">
                     <feature.icon className="w-5 h-5 text-white" />
                   </div>
                   <div>
@@ -98,10 +98,10 @@ export function OperationsControlSection() {
           {features.slice(3).map((feature, index) => (
             <div
               key={index}
-              className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl border border-gray-200 hover:border-[#EFB621] transition-all"
+              className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl border border-gray-200 hover:border-[#B78B4E] transition-all"
             >
-              <div className="w-12 h-12 bg-[#EFB621]/10 rounded-lg flex items-center justify-center mb-4">
-                <feature.icon className="w-6 h-6 text-[#EFB621]" />
+              <div className="w-12 h-12 bg-[#B78B4E]/10 rounded-lg flex items-center justify-center mb-4">
+                <feature.icon className="w-6 h-6 text-[#B78B4E]" />
               </div>
               <h4 className="text-lg text-gray-900 mb-2">{feature.title}</h4>
               <p className="text-gray-600">{feature.description}</p>

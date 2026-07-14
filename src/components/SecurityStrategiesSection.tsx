@@ -56,7 +56,7 @@ export function SecurityStrategiesSection() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-[#EFB621] text-white px-4 py-2 rounded-full mb-4">
+          <div className="inline-block bg-[#B78B4E] text-white px-4 py-2 rounded-full mb-4">
             {t('strategies.badge')}
           </div>
           <h2 className="text-4xl mb-4">{t('strategies.title')}</h2>
@@ -74,7 +74,7 @@ export function SecurityStrategiesSection() {
                 className="flex gap-4 p-4 bg-white/5 backdrop-blur-sm rounded-lg hover:bg-white/10 transition-colors border border-white/10"
               >
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 bg-[#EFB621] rounded-lg flex items-center justify-center">
+                  <div className="w-12 h-12 bg-[#B78B4E] rounded-lg flex items-center justify-center">
                     <strategy.icon className="w-6 h-6 text-white" />
                   </div>
                 </div>
@@ -95,7 +95,7 @@ export function SecurityStrategiesSection() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -left-6 bg-[#EFB621] p-6 rounded-xl shadow-2xl">
+            <div className="absolute -bottom-6 -left-6 bg-[#B78B4E] p-6 rounded-xl shadow-2xl">
               <div className="text-4xl">{t('strategies.badge.footer')}</div>
               <div className="text-lg">{t('strategies.coverage')}</div>
             </div>

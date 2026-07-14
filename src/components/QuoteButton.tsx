@@ -20,9 +20,9 @@ export function QuoteButton({ variant = 'primary', size = 'md', className = '' }
   };
 
   const variantClasses = {
-    primary: 'bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white shadow-lg hover:shadow-2xl hover:shadow-[#EFB621]/50',
-    secondary: 'bg-white text-[#EFB621] border-2 border-[#EFB621] shadow-lg hover:bg-[#EFB621] hover:text-white',
-    floating: 'bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white shadow-2xl hover:shadow-[#EFB621]/60',
+    primary: 'bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white shadow-lg hover:shadow-2xl hover:shadow-[#B78B4E]/50',
+    secondary: 'bg-white text-[#B78B4E] border-2 border-[#B78B4E] shadow-lg hover:bg-[#B78B4E] hover:text-white',
+    floating: 'bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white shadow-2xl hover:shadow-[#B78B4E]/60',
   };
 
   return (

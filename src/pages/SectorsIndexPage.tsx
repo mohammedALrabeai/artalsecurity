@@ -54,8 +54,8 @@ export function SectorsIndexPage() {
       <section className="bg-[#0B1F3A] text-white pt-32 pb-16">
         <div className="max-w-5xl mx-auto px-6">
           <div className="flex items-center gap-3 mb-4">
-            <ShieldCheck className="w-9 h-9 text-[#EFB621]" />
-            <span className="text-[#EFB621] font-semibold">
+            <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
+            <span className="text-[#B78B4E] font-semibold">
               {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
             </span>
           </div>
@@ -74,13 +74,13 @@ export function SectorsIndexPage() {
               <Link
                 key={s.slug}
                 to={localePath(`/sectors/${s.slug}`)}
-                className="group bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-lg hover:border-[#EFB621] transition-all"
+                className="group bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-lg hover:border-[#B78B4E] transition-all"
               >
-                <h2 className="text-xl font-bold text-[#0B1F3A] mb-2 group-hover:text-[#EFB621] transition-colors">
+                <h2 className="text-xl font-bold text-[#0B1F3A] mb-2 group-hover:text-[#B78B4E] transition-colors">
                   {c.name}
                 </h2>
                 <p className="text-gray-600 text-sm mb-4">{c.sites.slice(0, 3).join(' · ')}</p>
-                <span className="inline-flex items-center gap-2 text-[#EFB621] font-semibold text-sm">
+                <span className="inline-flex items-center gap-2 text-[#B78B4E] font-semibold text-sm">
                   {isAr ? 'اعرف المزيد' : 'Learn more'}
                   <ArrowRight className={`w-4 h-4 ${isAr ? 'rotate-180' : ''}`} />
                 </span>

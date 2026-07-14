@@ -57,13 +57,13 @@ export function BlogIndexPage() {
         ) : (
           <div className="grid sm:grid-cols-2 gap-6">
             {ARTICLES_SORTED.map((a) => (
-              <Link key={a.slug} to={localePath(`/blog/${a.slug}`)} className="group bg-white border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:border-[#EFB621] transition-all flex flex-col">
-                <span className="inline-block w-fit bg-[#EFB621]/15 text-[#0B1F3A] text-xs font-bold px-3 py-1 rounded-full mb-3">{a.category[language]}</span>
-                <h2 className="text-lg font-bold text-[#0B1F3A] mb-2 group-hover:text-[#EFB621] transition-colors">{a[language].title}</h2>
+              <Link key={a.slug} to={localePath(`/blog/${a.slug}`)} className="group bg-white border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:border-[#B78B4E] transition-all flex flex-col">
+                <span className="inline-block w-fit bg-[#B78B4E]/15 text-[#0B1F3A] text-xs font-bold px-3 py-1 rounded-full mb-3">{a.category[language]}</span>
+                <h2 className="text-lg font-bold text-[#0B1F3A] mb-2 group-hover:text-[#B78B4E] transition-colors">{a[language].title}</h2>
                 <p className="text-gray-600 text-sm mb-4 flex-1">{a[language].excerpt}</p>
                 <div className="flex items-center justify-between text-sm">
                   <span className="flex items-center gap-1 text-gray-400"><Calendar className="w-4 h-4" /><time dateTime={a.date}>{a.date}</time></span>
-                  <span className="flex items-center gap-1 text-[#EFB621] font-semibold">{isAr ? 'اقرأ' : 'Read'}<ArrowRight className={`w-4 h-4 ${isAr ? 'rotate-180' : ''}`} /></span>
+                  <span className="flex items-center gap-1 text-[#B78B4E] font-semibold">{isAr ? 'اقرأ' : 'Read'}<ArrowRight className={`w-4 h-4 ${isAr ? 'rotate-180' : ''}`} /></span>
                 </div>
               </Link>
             ))}

@@ -16,10 +16,10 @@ export function Markdown({ children }: { children: string }) {
         ul: (p) => <ul className="list-disc ms-6 space-y-2 mb-4 text-gray-700" {...p} />,
         ol: (p) => <ol className="list-decimal ms-6 space-y-2 mb-4 text-gray-700" {...p} />,
         li: (p) => <li className="leading-relaxed" {...p} />,
-        a: (p) => <a className="text-[#EFB621] underline hover:no-underline" {...p} />,
+        a: (p) => <a className="text-[#B78B4E] underline hover:no-underline" {...p} />,
         strong: (p) => <strong className="font-bold text-[#0B1F3A]" {...p} />,
         blockquote: (p) => (
-          <blockquote className="border-s-4 border-[#EFB621] ps-4 italic text-gray-600 my-4" {...p} />
+          <blockquote className="border-s-4 border-[#B78B4E] ps-4 italic text-gray-600 my-4" {...p} />
         ),
         table: (p) => <table className="w-full border-collapse my-4 text-sm" {...p} />,
         th: (p) => <th className="border border-gray-300 bg-gray-50 p-2 text-start" {...p} />,

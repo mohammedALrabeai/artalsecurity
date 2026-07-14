@@ -22,7 +22,7 @@ export function SectorPage() {
           <h1 className="text-2xl font-bold text-gray-900 mb-4">
             {isAr ? 'الصفحة غير موجودة' : 'Page not found'}
           </h1>
-          <Link to={localePath('/')} className="text-[#EFB621] underline">
+          <Link to={localePath('/')} className="text-[#B78B4E] underline">
             {isAr ? 'العودة للرئيسية' : 'Back to home'}
           </Link>
         </div>
@@ -88,15 +88,15 @@ export function SectorPage() {
       <section className="bg-[#0B1F3A] text-white pt-32 pb-16">
         <div className="max-w-5xl mx-auto px-6">
           <nav className="text-sm text-gray-300 mb-6">
-            <Link to={localePath('/')} className="hover:text-[#EFB621]">
+            <Link to={localePath('/')} className="hover:text-[#B78B4E]">
               {isAr ? 'الرئيسية' : 'Home'}
             </Link>
             <span className="mx-2">/</span>
             <span>{c.name}</span>
           </nav>
           <div className="flex items-center gap-3 mb-4">
-            <ShieldCheck className="w-9 h-9 text-[#EFB621]" />
-            <span className="text-[#EFB621] font-semibold">
+            <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
+            <span className="text-[#B78B4E] font-semibold">
               {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
             </span>
           </div>
@@ -106,7 +106,7 @@ export function SectorPage() {
             <QuoteButton />
             <a
               href="tel:+966133449993"
-              className="inline-flex items-center gap-2 border border-white/30 hover:border-[#EFB621] hover:text-[#EFB621] text-white rounded-lg px-6 py-3 transition-colors"
+              className="inline-flex items-center gap-2 border border-white/30 hover:border-[#B78B4E] hover:text-[#B78B4E] text-white rounded-lg px-6 py-3 transition-colors"
             >
               <Phone className="w-5 h-5" />
               {isAr ? 'اتصل بنا الآن' : 'Call us now'}
@@ -116,22 +116,22 @@ export function SectorPage() {
       </section>
 
       {/* Trust strip */}
-      <section className="bg-[#EFB621]/10 border-b border-[#EFB621]/30">
+      <section className="bg-[#B78B4E]/10 border-b border-[#B78B4E]/30">
         <div className="max-w-5xl mx-auto px-6 py-5 grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-sm text-[#0B1F3A]">
           <div className="flex flex-col items-center gap-1">
-            <ShieldCheck className="w-6 h-6 text-[#EFB621]" />
+            <ShieldCheck className="w-6 h-6 text-[#B78B4E]" />
             <span className="font-semibold">{isAr ? 'ترخيص رقم 361' : 'License No. 361'}</span>
           </div>
           <div className="flex flex-col items-center gap-1">
-            <MapPin className="w-6 h-6 text-[#EFB621]" />
+            <MapPin className="w-6 h-6 text-[#B78B4E]" />
             <span className="font-semibold">{isAr ? 'جميع مناطق المملكة' : 'All regions of KSA'}</span>
           </div>
           <div className="flex flex-col items-center gap-1">
-            <Clock className="w-6 h-6 text-[#EFB621]" />
+            <Clock className="w-6 h-6 text-[#B78B4E]" />
             <span className="font-semibold">{isAr ? 'عمليات 24/7' : '24/7 operations'}</span>
           </div>
           <div className="flex flex-col items-center gap-1">
-            <Users className="w-6 h-6 text-[#EFB621]" />
+            <Users className="w-6 h-6 text-[#B78B4E]" />
             <span className="font-semibold">{isAr ? 'كوادر مدرّبة' : 'Trained personnel'}</span>
           </div>
         </div>
@@ -160,7 +160,7 @@ export function SectorPage() {
           <ul className="space-y-3">
             {c.points.map((p) => (
               <li key={p} className="flex items-start gap-3">
-                <CheckCircle2 className="w-6 h-6 text-[#EFB621] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-6 h-6 text-[#B78B4E] shrink-0 mt-0.5" />
                 <span className="text-gray-700 leading-relaxed">{p}</span>
               </li>
             ))}
@@ -207,7 +207,7 @@ export function SectorPage() {
               <Link
                 key={s.slug}
                 to={localePath(`/sectors/${s.slug}`)}
-                className="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-[#EFB621] hover:text-[#EFB621] rounded-full px-5 py-2.5 transition-colors text-gray-700"
+                className="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-[#B78B4E] hover:text-[#B78B4E] rounded-full px-5 py-2.5 transition-colors text-gray-700"
               >
                 <ArrowLeft className={`w-4 h-4 ${isAr ? '' : 'rotate-180'}`} />
                 {s[language].name}
@@ -216,7 +216,7 @@ export function SectorPage() {
           </div>
           <Link
             to={localePath('/sectors')}
-            className="inline-block mt-5 text-[#EFB621] font-semibold hover:underline"
+            className="inline-block mt-5 text-[#B78B4E] font-semibold hover:underline"
           >
             {isAr ? 'عرض جميع القطاعات ←' : '→ View all sectors'}
           </Link>

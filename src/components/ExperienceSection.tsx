@@ -47,7 +47,7 @@ export function ExperienceSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+          <div className="inline-block bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
             {t('experience.badge')}
           </div>
           <h2 className="text-4xl text-gray-900 mb-4">{t('experience.title')}</h2>
@@ -63,8 +63,8 @@ export function ExperienceSection() {
               key={index}
               className="bg-white p-6 rounded-xl hover:shadow-lg transition-shadow border border-gray-100 group"
             >
-              <div className="inline-flex items-center justify-center w-12 h-12 bg-[#EFB621]/10 group-hover:bg-[#EFB621] rounded-lg mb-4 transition-colors">
-                <exp.icon className="w-6 h-6 text-[#EFB621] group-hover:text-white transition-colors" />
+              <div className="inline-flex items-center justify-center w-12 h-12 bg-[#B78B4E]/10 group-hover:bg-[#B78B4E] rounded-lg mb-4 transition-colors">
+                <exp.icon className="w-6 h-6 text-[#B78B4E] group-hover:text-white transition-colors" />
               </div>
               <h3 className="text-lg text-gray-900 mb-2">{exp.title}</h3>
               <p className="text-gray-600">{exp.description}</p>

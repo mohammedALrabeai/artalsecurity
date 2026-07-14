@@ -37,7 +37,7 @@ export function SecurityDepartmentSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+          <div className="inline-block bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
             {t('department.badge')}
           </div>
           <h2 className="text-4xl text-gray-900 mb-4">{t('department.title')}</h2>
@@ -51,10 +51,10 @@ export function SecurityDepartmentSection() {
           {responsibilities.map((item, index) => (
             <div
               key={index}
-              className="bg-white p-6 rounded-xl border border-gray-200 hover:border-[#EFB621] transition-all hover:shadow-lg group"
+              className="bg-white p-6 rounded-xl border border-gray-200 hover:border-[#B78B4E] transition-all hover:shadow-lg group"
             >
-              <div className="w-14 h-14 bg-[#EFB621]/10 group-hover:bg-[#EFB621] rounded-xl flex items-center justify-center mb-4 transition-colors">
-                <item.icon className="w-7 h-7 text-[#EFB621] group-hover:text-white transition-colors" />
+              <div className="w-14 h-14 bg-[#B78B4E]/10 group-hover:bg-[#B78B4E] rounded-xl flex items-center justify-center mb-4 transition-colors">
+                <item.icon className="w-7 h-7 text-[#B78B4E] group-hover:text-white transition-colors" />
               </div>
               <h3 className="text-xl text-gray-900 mb-3">{item.title}</h3>
               <p className="text-gray-600">{item.description}</p>
@@ -63,7 +63,7 @@ export function SecurityDepartmentSection() {
         </div>
 
         {/* Additional Info */}
-        <div className="bg-gradient-to-r from-[#EFB621] to-[#d9a41d] p-8 rounded-2xl text-white">
+        <div className="bg-gradient-to-r from-[#B78B4E] to-[#96703B] p-8 rounded-2xl text-white">
           <div className="flex items-start gap-6">
             <div className="flex-shrink-0">
               <div className="w-16 h-16 bg-white/20 rounded-xl flex items-center justify-center">

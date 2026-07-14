@@ -14,8 +14,8 @@ export function FloatingContactBar() {
       label: language === 'ar' ? 'اتصل الآن' : 'Call Now',
       href: `tel:+966${primaryPhone.substring(1)}`,
       value: primaryPhone,
-      bgColor: 'bg-gradient-to-br from-[#EFB621] to-[#d9a41d]',
-      hoverShadow: 'hover:shadow-[#EFB621]/50',
+      bgColor: 'bg-gradient-to-br from-[#B78B4E] to-[#96703B]',
+      hoverShadow: 'hover:shadow-[#B78B4E]/50',
     },
     {
       icon: MessageCircle,

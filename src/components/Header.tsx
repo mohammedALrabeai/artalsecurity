@@ -60,7 +60,7 @@ export function Header() {
         : 'bg-white/90 backdrop-blur-sm shadow-md'
     }`}>
       {/* Progress Bar */}
-      <div className="absolute top-0 left-0 h-1 bg-gradient-to-r from-[#EFB621] via-[#FFD700] to-[#EFB621] transition-all duration-300"
+      <div className="absolute top-0 left-0 h-1 bg-gradient-to-r from-[#B78B4E] via-[#CDA86B] to-[#B78B4E] transition-all duration-300"
         style={{ width: `${scrollProgress}%` }}
       />
       
@@ -68,7 +68,7 @@ export function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link to={localePath('/')} className="flex items-center gap-3">
-            <div className={`bg-[#EFB621] p-2 rounded-lg transition-all duration-300 ${
+            <div className={`bg-[#B78B4E] p-2 rounded-lg transition-all duration-300 ${
               isScrolled ? 'scale-90' : 'scale-100'
             }`}>
               <Shield className="w-8 h-8 text-white" />
@@ -86,20 +86,20 @@ export function Header() {
                 <Link
                   key={item.label}
                   to={localePath(item.href)}
-                  className="text-gray-700 hover:text-[#EFB621] transition-all duration-300 relative group"
+                  className="text-gray-700 hover:text-[#B78B4E] transition-all duration-300 relative group"
                 >
                   {item.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EFB621] group-hover:w-full transition-all duration-300" />
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#B78B4E] group-hover:w-full transition-all duration-300" />
                 </Link>
               ) : (
                 <a
                   key={item.label}
                   href={item.href}
                   onClick={() => handleNavClick(item)}
-                  className="text-gray-700 hover:text-[#EFB621] transition-all duration-300 relative group"
+                  className="text-gray-700 hover:text-[#B78B4E] transition-all duration-300 relative group"
                 >
                   {item.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EFB621] group-hover:w-full transition-all duration-300" />
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#B78B4E] group-hover:w-full transition-all duration-300" />
                 </a>
               )
             ))}
@@ -121,7 +121,7 @@ export function Header() {
           <div className="flex items-center gap-3 lg:hidden">
             <button
               onClick={toggleLanguage}
-              className="bg-[#EFB621] text-white p-2 rounded-lg hover:bg-[#d9a41d] transition-all duration-300"
+              className="bg-[#B78B4E] text-white p-2 rounded-lg hover:bg-[#96703B] transition-all duration-300"
             >
               <Languages className="w-5 h-5" />
             </button>
@@ -142,7 +142,7 @@ export function Header() {
                 <Link
                   key={item.label}
                   to={localePath(item.href)}
-                  className="block py-2 text-gray-700 hover:text-[#EFB621] transition-colors"
+                  className="block py-2 text-gray-700 hover:text-[#B78B4E] transition-colors"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.label}
@@ -151,7 +151,7 @@ export function Header() {
                 <a
                   key={item.label}
                   href={item.href}
-                  className="block py-2 text-gray-700 hover:text-[#EFB621] transition-colors"
+                  className="block py-2 text-gray-700 hover:text-[#B78B4E] transition-colors"
                   onClick={() => handleNavClick(item)}
                 >
                   {item.label}

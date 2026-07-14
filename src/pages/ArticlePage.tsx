@@ -22,7 +22,7 @@ export function ArticlePage() {
       <main className="min-h-screen flex items-center justify-center pt-28 pb-20 text-center">
         <div>
           <h1 className="text-2xl font-bold text-gray-900 mb-4">{isAr ? 'المقال غير موجود' : 'Article not found'}</h1>
-          <Link to={localePath('/blog')} className="text-[#EFB621] underline">{isAr ? 'العودة للمدوّنة' : 'Back to blog'}</Link>
+          <Link to={localePath('/blog')} className="text-[#B78B4E] underline">{isAr ? 'العودة للمدوّنة' : 'Back to blog'}</Link>
         </div>
       </main>
     );
@@ -65,11 +65,11 @@ export function ArticlePage() {
       <section className="bg-[#0B1F3A] text-white pt-32 pb-14">
         <div className="max-w-3xl mx-auto px-6">
           <nav className="text-sm text-gray-300 mb-6">
-            <Link to={localePath('/')} className="hover:text-[#EFB621]">{isAr ? 'الرئيسية' : 'Home'}</Link>
+            <Link to={localePath('/')} className="hover:text-[#B78B4E]">{isAr ? 'الرئيسية' : 'Home'}</Link>
             <span className="mx-2">/</span>
-            <Link to={localePath('/blog')} className="hover:text-[#EFB621]">{isAr ? 'المدوّنة' : 'Blog'}</Link>
+            <Link to={localePath('/blog')} className="hover:text-[#B78B4E]">{isAr ? 'المدوّنة' : 'Blog'}</Link>
           </nav>
-          <span className="inline-block bg-[#EFB621] text-[#0B1F3A] text-xs font-bold px-3 py-1 rounded-full mb-4">
+          <span className="inline-block bg-[#B78B4E] text-[#0B1F3A] text-xs font-bold px-3 py-1 rounded-full mb-4">
             {article.category[language]}
           </span>
           <h1 className="text-3xl md:text-4xl font-extrabold leading-tight mb-4">{c.title}</h1>
@@ -98,9 +98,9 @@ export function ArticlePage() {
             <h2 className="text-xl font-bold text-[#0B1F3A] mb-5">{isAr ? 'مقالات ذات صلة' : 'Related articles'}</h2>
             <div className="space-y-3">
               {related.map((a) => (
-                <Link key={a.slug} to={localePath(`/blog/${a.slug}`)} className="flex items-center justify-between gap-3 bg-white border border-gray-200 hover:border-[#EFB621] rounded-xl p-4 transition-colors group">
-                  <span className="font-semibold text-[#0B1F3A] group-hover:text-[#EFB621] transition-colors">{a[language].title}</span>
-                  <ArrowLeft className={`w-5 h-5 text-[#EFB621] shrink-0 ${isAr ? '' : 'rotate-180'}`} />
+                <Link key={a.slug} to={localePath(`/blog/${a.slug}`)} className="flex items-center justify-between gap-3 bg-white border border-gray-200 hover:border-[#B78B4E] rounded-xl p-4 transition-colors group">
+                  <span className="font-semibold text-[#0B1F3A] group-hover:text-[#B78B4E] transition-colors">{a[language].title}</span>
+                  <ArrowLeft className={`w-5 h-5 text-[#B78B4E] shrink-0 ${isAr ? '' : 'rotate-180'}`} />
                 </Link>
               ))}
             </div>
@@ -115,7 +115,7 @@ export function ArticlePage() {
               <Link
                 key={s.slug}
                 to={localePath(`/sectors/${s.slug}`)}
-                className="text-sm bg-white border border-gray-200 hover:border-[#EFB621] hover:text-[#EFB621] rounded-full px-4 py-2 transition-colors text-gray-700"
+                className="text-sm bg-white border border-gray-200 hover:border-[#B78B4E] hover:text-[#B78B4E] rounded-full px-4 py-2 transition-colors text-gray-700"
               >
                 {s[language].name}
               </Link>

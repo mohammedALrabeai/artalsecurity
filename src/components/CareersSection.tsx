@@ -104,9 +104,9 @@ export function CareersSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-[#EFB621]/10 px-6 py-3 rounded-full mb-6">
-            <Briefcase className="w-5 h-5 text-[#EFB621]" />
-            <span className="text-[#EFB621]">
+          <div className="inline-flex items-center gap-2 bg-[#B78B4E]/10 px-6 py-3 rounded-full mb-6">
+            <Briefcase className="w-5 h-5 text-[#B78B4E]" />
+            <span className="text-[#B78B4E]">
               {language === 'ar' ? 'الوظائف' : 'Careers'}
             </span>
           </div>
@@ -127,8 +127,8 @@ export function CareersSection() {
               key={index}
               className="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
             >
-              <div className="w-12 h-12 bg-[#EFB621]/10 rounded-xl flex items-center justify-center mb-4">
-                <benefit.icon className="w-6 h-6 text-[#EFB621]" />
+              <div className="w-12 h-12 bg-[#B78B4E]/10 rounded-xl flex items-center justify-center mb-4">
+                <benefit.icon className="w-6 h-6 text-[#B78B4E]" />
               </div>
               <h3 className="text-lg mb-2 text-gray-900">{benefit.title}</h3>
               <p className="text-gray-600 text-sm">{benefit.description}</p>
@@ -152,28 +152,28 @@ export function CareersSection() {
                     {/* Position Info */}
                     <div className="flex-1">
                       <div className="flex items-start gap-4 mb-4">
-                        <div className="w-14 h-14 bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-xl flex items-center justify-center flex-shrink-0">
+                        <div className="w-14 h-14 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-xl flex items-center justify-center flex-shrink-0">
                           <Briefcase className="w-7 h-7 text-white" />
                         </div>
                         <div className="flex-1">
-                          <h4 className="text-2xl mb-2 text-gray-900 group-hover:text-[#EFB621] transition-colors">
+                          <h4 className="text-2xl mb-2 text-gray-900 group-hover:text-[#B78B4E] transition-colors">
                             {position.title}
                           </h4>
                           <div className="flex flex-wrap gap-4 text-sm text-gray-600">
                             <div className="flex items-center gap-1">
-                              <MapPin className="w-4 h-4 text-[#EFB621]" />
+                              <MapPin className="w-4 h-4 text-[#B78B4E]" />
                               {position.location}
                             </div>
                             <div className="flex items-center gap-1">
-                              <Clock className="w-4 h-4 text-[#EFB621]" />
+                              <Clock className="w-4 h-4 text-[#B78B4E]" />
                               {position.type}
                             </div>
                             <div className="flex items-center gap-1">
-                              <Briefcase className="w-4 h-4 text-[#EFB621]" />
+                              <Briefcase className="w-4 h-4 text-[#B78B4E]" />
                               {language === 'ar' ? 'الخبرة: ' : 'Experience: '}{position.experience}
                             </div>
                             <div className="flex items-center gap-1">
-                              <Users className="w-4 h-4 text-[#EFB621]" />
+                              <Users className="w-4 h-4 text-[#B78B4E]" />
                               {position.positions} {language === 'ar' ? 'وظائف متاحة' : 'positions'}
                             </div>
                           </div>
@@ -189,7 +189,7 @@ export function CareersSection() {
                         <ul className="space-y-1">
                           {position.requirements.map((req, idx) => (
                             <li key={idx} className="text-sm text-gray-600 flex items-start gap-2">
-                              <ChevronRight className="w-4 h-4 text-[#EFB621] mt-0.5 flex-shrink-0" />
+                              <ChevronRight className="w-4 h-4 text-[#B78B4E] mt-0.5 flex-shrink-0" />
                               <span>{req}</span>
                             </li>
                           ))}
@@ -197,7 +197,7 @@ export function CareersSection() {
                       </div>
 
                       <div className="flex items-center gap-2 text-sm">
-                        <DollarSign className="w-4 h-4 text-[#EFB621]" />
+                        <DollarSign className="w-4 h-4 text-[#B78B4E]" />
                         <span className="text-gray-600">
                           {language === 'ar' ? 'الراتب: ' : 'Salary: '}{position.salary}
                         </span>
@@ -208,7 +208,7 @@ export function CareersSection() {
                     <div className="lg:flex-shrink-0">
                       <button
                         onClick={() => handleApply(position.title)}
-                        className="w-full lg:w-auto bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white px-8 py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl flex items-center justify-center gap-2 group"
+                        className="w-full lg:w-auto bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white px-8 py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl flex items-center justify-center gap-2 group"
                       >
                         <span>{language === 'ar' ? 'قدم الآن' : 'Apply Now'}</span>
                         <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -218,14 +218,14 @@ export function CareersSection() {
                 </div>
 
                 {/* Decorative Bottom Border */}
-                <div className="h-1 bg-gradient-to-r from-[#EFB621] to-[#d9a41d] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
+                <div className="h-1 bg-gradient-to-r from-[#B78B4E] to-[#96703B] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
               </div>
             ))}
           </div>
         </div>
 
         {/* CTA Section */}
-        <div className="bg-gradient-to-r from-[#EFB621] to-[#d9a41d] rounded-3xl p-12 text-center relative overflow-hidden">
+        <div className="bg-gradient-to-r from-[#B78B4E] to-[#96703B] rounded-3xl p-12 text-center relative overflow-hidden">
           {/* Background Pattern */}
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0" style={{
@@ -247,7 +247,7 @@ export function CareersSection() {
                 setSelectedPosition('');
                 setIsModalOpen(true);
               }}
-              className="bg-white text-[#EFB621] px-8 py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl inline-flex items-center gap-2"
+              className="bg-white text-[#B78B4E] px-8 py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl inline-flex items-center gap-2"
             >
               <Briefcase className="w-5 h-5" />
               <span>{language === 'ar' ? 'أرسل سيرتك الذاتية' : 'Send Your CV'}</span>

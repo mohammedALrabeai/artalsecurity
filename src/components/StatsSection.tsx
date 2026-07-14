@@ -52,7 +52,7 @@ export function StatsSection() {
   const colors = [
     'from-blue-500 to-blue-600',
     'from-green-500 to-green-600',
-    'from-[#EFB621] to-[#d9a41d]',
+    'from-[#B78B4E] to-[#96703B]',
     'from-red-500 to-red-600',
     'from-purple-500 to-purple-600',
     'from-emerald-500 to-emerald-600',
@@ -69,14 +69,14 @@ export function StatsSection() {
     <section ref={sectionRef} className="py-24 bg-gray-900 relative overflow-hidden">
       {/* Animated Background */}
       <div className="absolute inset-0">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#EFB621] rounded-full blur-3xl opacity-20 animate-pulse" />
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#B78B4E] rounded-full blur-3xl opacity-20 animate-pulse" />
         <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-20 animate-pulse" style={{ animationDelay: '1s' }} />
       </div>
 
       {/* Grid Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
-          backgroundImage: `linear-gradient(#EFB621 1px, transparent 1px), linear-gradient(90deg, #EFB621 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(#B78B4E 1px, transparent 1px), linear-gradient(90deg, #B78B4E 1px, transparent 1px)`,
           backgroundSize: '50px 50px',
         }} />
       </div>
@@ -145,7 +145,7 @@ export function StatsSection() {
             </p>
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white px-8 py-4 rounded-xl hover:scale-105 transition-transform duration-300 shadow-2xl hover:shadow-[#EFB621]/50"
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white px-8 py-4 rounded-xl hover:scale-105 transition-transform duration-300 shadow-2xl hover:shadow-[#B78B4E]/50"
             >
               {language === 'ar' ? 'ابدأ مشروعك معنا' : 'Start Your Project'}
               <TrendingUp className="w-5 h-5" />

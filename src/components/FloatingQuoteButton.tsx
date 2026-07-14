@@ -12,7 +12,7 @@ export function FloatingQuoteButton() {
     return (
       <button
         onClick={() => setIsMinimized(false)}
-        className={`fixed ${language === 'ar' ? 'right-6 md:right-8' : 'left-6 md:left-8'} bottom-40 z-40 w-14 h-14 bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-full shadow-2xl hover:shadow-[#EFB621]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110`}
+        className={`fixed ${language === 'ar' ? 'right-6 md:right-8' : 'left-6 md:left-8'} bottom-40 z-40 w-14 h-14 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-full shadow-2xl hover:shadow-[#B78B4E]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110`}
         style={{ animation: 'float 3s ease-in-out infinite' }}
       >
         <FileText className="w-6 h-6 text-white group-hover:rotate-12 transition-transform" />
@@ -28,7 +28,7 @@ export function FloatingQuoteButton() {
         style={{ animation: 'float 3s ease-in-out infinite' }}
       >
         {/* Main Card */}
-        <div className="bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-2xl shadow-2xl overflow-hidden">
+        <div className="bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-2xl shadow-2xl overflow-hidden">
           {/* Close/Minimize Button */}
           <button
             onClick={() => setIsMinimized(true)}
@@ -92,7 +92,7 @@ export function FloatingQuoteButton() {
         </div>
 
         {/* Pulsing Ring */}
-        <div className="absolute -inset-2 bg-[#EFB621] rounded-2xl animate-ping opacity-20 -z-10" />
+        <div className="absolute -inset-2 bg-[#B78B4E] rounded-2xl animate-ping opacity-20 -z-10" />
       </div>
 
       <QuoteModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />

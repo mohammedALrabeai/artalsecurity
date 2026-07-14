@@ -168,9 +168,9 @@ export function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
         <div className="max-w-3xl">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-[#EFB621]/20 border border-[#EFB621] rounded-full px-4 py-2 mb-6 animate-pulse">
-            <Shield className="w-5 h-5 text-[#EFB621]" />
-            <span className="text-[#EFB621]">
+          <div className="inline-flex items-center gap-2 bg-[#B78B4E]/20 border border-[#B78B4E] rounded-full px-4 py-2 mb-6 animate-pulse">
+            <Shield className="w-5 h-5 text-[#B78B4E]" />
+            <span className="text-[#B78B4E]">
               {t("hero.badge")}
             </span>
           </div>
@@ -186,7 +186,7 @@ export function Hero() {
           <div className="flex flex-wrap gap-4 mb-16">
             <a
               href="#services"
-              className="inline-flex items-center gap-2 bg-[#EFB621] text-gray-900 px-8 py-4 rounded-lg hover:bg-[#EFB621]/90 transition-all duration-300 hover:shadow-2xl hover:shadow-[#EFB621]/50 hover:scale-105 group"
+              className="inline-flex items-center gap-2 bg-[#B78B4E] text-gray-900 px-8 py-4 rounded-lg hover:bg-[#B78B4E]/90 transition-all duration-300 hover:shadow-2xl hover:shadow-[#B78B4E]/50 hover:scale-105 group"
             >
               {t("hero.cta.services")}
               <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -207,7 +207,7 @@ export function Hero() {
                 className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 hover:scale-105 hover:shadow-xl"
               >
                 <div className="flex items-center gap-4">
-                  <div className="bg-[#EFB621] p-3 rounded-lg">
+                  <div className="bg-[#B78B4E] p-3 rounded-lg">
                     <stat.icon className="w-6 h-6 text-white" />
                   </div>
                   <div>

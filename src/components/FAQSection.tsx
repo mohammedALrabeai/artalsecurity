@@ -84,7 +84,7 @@ export function FAQSection() {
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
-          backgroundImage: `radial-gradient(circle at 2px 2px, #EFB621 1px, transparent 0)`,
+          backgroundImage: `radial-gradient(circle at 2px 2px, #B78B4E 1px, transparent 0)`,
           backgroundSize: '40px 40px',
         }} />
       </div>
@@ -93,9 +93,9 @@ export function FAQSection() {
         {/* Header */}
         <ScrollReveal direction="up">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 bg-[#EFB621]/10 px-4 py-2 rounded-full mb-4">
-              <HelpCircle className="w-4 h-4 text-[#EFB621]" />
-              <span className="text-sm text-[#EFB621]">
+            <div className="inline-flex items-center gap-2 bg-[#B78B4E]/10 px-4 py-2 rounded-full mb-4">
+              <HelpCircle className="w-4 h-4 text-[#B78B4E]" />
+              <span className="text-sm text-[#B78B4E]">
                 {language === 'ar' ? 'الأسئلة الشائعة' : 'FAQ'}
               </span>
             </div>
@@ -123,7 +123,7 @@ export function FAQSection() {
                     {faq.question}
                   </span>
                   <ChevronDown
-                    className={`w-6 h-6 text-[#EFB621] flex-shrink-0 transition-transform duration-300 ${
+                    className={`w-6 h-6 text-[#B78B4E] flex-shrink-0 transition-transform duration-300 ${
                       openIndex === index ? 'rotate-180' : ''
                     }`}
                   />
@@ -148,7 +148,7 @@ export function FAQSection() {
 
         {/* Contact CTA */}
         <ScrollReveal direction="up" delay={400}>
-          <div className="mt-16 text-center bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-2xl p-8 shadow-2xl">
+          <div className="mt-16 text-center bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-2xl p-8 shadow-2xl">
             <h3 className="text-2xl md:text-3xl mb-4 text-white">
               {language === 'ar' ? 'لديك سؤال آخر؟' : 'Have Another Question?'}
             </h3>

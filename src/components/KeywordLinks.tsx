@@ -65,7 +65,7 @@ export function KeywordLinks() {
           <Link
             key={i}
             to={localePath(k.path)}
-            className="text-xs text-gray-400 bg-white/5 hover:bg-[#EFB621] hover:text-gray-900 rounded-full px-3 py-1.5 transition-colors"
+            className="text-xs text-gray-400 bg-white/5 hover:bg-[#B78B4E] hover:text-gray-900 rounded-full px-3 py-1.5 transition-colors"
           >
             {isAr ? k.ar : k.en}
           </Link>

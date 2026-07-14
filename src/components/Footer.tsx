@@ -94,14 +94,14 @@ export function Footer() {
     <footer id="contact" className="bg-gray-900 text-white relative overflow-hidden">
       {/* Decorative Background */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 left-0 w-96 h-96 bg-[#EFB621] rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#EFB621] rounded-full blur-3xl" />
+        <div className="absolute top-0 left-0 w-96 h-96 bg-[#B78B4E] rounded-full blur-3xl" />
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#B78B4E] rounded-full blur-3xl" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Contact CTA Section */}
         <ScrollReveal direction="up" delay={100}>
-          <div className="bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-2xl p-8 md:p-12 mb-16 text-center">
+          <div className="bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-2xl p-8 md:p-12 mb-16 text-center">
             <h2 className="text-3xl md:text-4xl mb-4">
               {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
             </h2>
@@ -118,7 +118,7 @@ export function Footer() {
           <ScrollReveal direction="up" delay={100}>
             <div>
               <div className="flex items-center gap-3 mb-6">
-                <div className="bg-[#EFB621] p-2 rounded-lg">
+                <div className="bg-[#B78B4E] p-2 rounded-lg">
                   <Shield className="w-8 h-8 text-white" />
                 </div>
                 <div>
@@ -142,7 +142,7 @@ export function Footer() {
                       href={social.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-10 h-10 bg-white/10 hover:bg-[#EFB621] rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110 hover:rotate-6 group"
+                      className="w-10 h-10 bg-white/10 hover:bg-[#B78B4E] rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110 hover:rotate-6 group"
                       aria-label={social.name}
                     >
                       <div className="group-hover:scale-110 transition-transform">
@@ -165,17 +165,17 @@ export function Footer() {
                     {link.type === 'route' ? (
                       <Link
                         to={localePath(link.href)}
-                        className="text-gray-400 hover:text-[#EFB621] transition-colors duration-300 flex items-center gap-2 group"
+                        className="text-gray-400 hover:text-[#B78B4E] transition-colors duration-300 flex items-center gap-2 group"
                       >
-                        <span className="w-0 h-0.5 bg-[#EFB621] group-hover:w-4 transition-all duration-300" />
+                        <span className="w-0 h-0.5 bg-[#B78B4E] group-hover:w-4 transition-all duration-300" />
                         {link.label}
                       </Link>
                     ) : (
                       <a
                         href={link.href}
-                        className="text-gray-400 hover:text-[#EFB621] transition-colors duration-300 flex items-center gap-2 group"
+                        className="text-gray-400 hover:text-[#B78B4E] transition-colors duration-300 flex items-center gap-2 group"
                       >
-                        <span className="w-0 h-0.5 bg-[#EFB621] group-hover:w-4 transition-all duration-300" />
+                        <span className="w-0 h-0.5 bg-[#B78B4E] group-hover:w-4 transition-all duration-300" />
                         {link.label}
                       </a>
                     )}
@@ -184,7 +184,7 @@ export function Footer() {
               </ul>
 
               <h4 className="text-lg mb-4 mt-8">
-                <Link to={localePath('/sectors')} className="hover:text-[#EFB621] transition-colors">
+                <Link to={localePath('/sectors')} className="hover:text-[#B78B4E] transition-colors">
                   {language === 'ar' ? 'القطاعات التي نخدمها' : 'Sectors We Serve'}
                 </Link>
               </h4>
@@ -193,9 +193,9 @@ export function Footer() {
                   <li key={index}>
                     <Link
                       to={localePath(link.href)}
-                      className="text-gray-400 hover:text-[#EFB621] transition-colors duration-300 flex items-center gap-2 group"
+                      className="text-gray-400 hover:text-[#B78B4E] transition-colors duration-300 flex items-center gap-2 group"
                     >
-                      <span className="w-0 h-0.5 bg-[#EFB621] group-hover:w-4 transition-all duration-300" />
+                      <span className="w-0 h-0.5 bg-[#B78B4E] group-hover:w-4 transition-all duration-300" />
                       {link.label}
                     </Link>
                   </li>
@@ -203,7 +203,7 @@ export function Footer() {
               </ul>
 
               <h4 className="text-lg mb-4 mt-8">
-                <Link to={localePath('/services')} className="hover:text-[#EFB621] transition-colors">
+                <Link to={localePath('/services')} className="hover:text-[#B78B4E] transition-colors">
                   {language === 'ar' ? 'خدماتنا' : 'Our Services'}
                 </Link>
               </h4>
@@ -212,9 +212,9 @@ export function Footer() {
                   <li key={index}>
                     <Link
                       to={localePath(link.href)}
-                      className="text-gray-400 hover:text-[#EFB621] transition-colors duration-300 flex items-center gap-2 group"
+                      className="text-gray-400 hover:text-[#B78B4E] transition-colors duration-300 flex items-center gap-2 group"
                     >
-                      <span className="w-0 h-0.5 bg-[#EFB621] group-hover:w-4 transition-all duration-300" />
+                      <span className="w-0 h-0.5 bg-[#B78B4E] group-hover:w-4 transition-all duration-300" />
                       {link.label}
                     </Link>
                   </li>
@@ -233,7 +233,7 @@ export function Footer() {
               {/* Address */}
               <div className="mb-6">
                 <div className="flex items-start gap-3 mb-2">
-                  <MapPin className="w-5 h-5 text-[#EFB621] flex-shrink-0 mt-0.5" />
+                  <MapPin className="w-5 h-5 text-[#B78B4E] flex-shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm text-gray-500 mb-1">
                       {language === 'ar' ? 'العنوان' : 'Address'}
@@ -252,7 +252,7 @@ export function Footer() {
                   href={SETTINGS.contact.mapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-[#EFB621] hover:text-[#d9a41d] transition-colors text-sm mt-2"
+                  className="inline-flex items-center gap-2 text-[#B78B4E] hover:text-[#96703B] transition-colors text-sm mt-2"
                 >
                   <MapPin className="w-4 h-4" />
                   {language === 'ar' ? 'عرض على الخريطة' : 'View on Map'}
@@ -262,7 +262,7 @@ export function Footer() {
               {/* Phones */}
               <div className="mb-6">
                 <div className="flex items-start gap-3">
-                  <Phone className="w-5 h-5 text-[#EFB621] flex-shrink-0 mt-0.5" />
+                  <Phone className="w-5 h-5 text-[#B78B4E] flex-shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm text-gray-500 mb-2">
                       {language === 'ar' ? 'أرقام الهواتف' : 'Phone Numbers'}
@@ -271,7 +271,7 @@ export function Footer() {
                       <a 
                         key={index}
                         href={`tel:+966${phone.substring(1)}`}
-                        className="block text-gray-300 hover:text-[#EFB621] transition-colors text-sm mb-1"
+                        className="block text-gray-300 hover:text-[#B78B4E] transition-colors text-sm mb-1"
                       >
                         {phone}
                       </a>
@@ -289,13 +289,13 @@ export function Footer() {
                 {language === 'ar' ? 'البريد الإلكتروني' : 'Email'}
               </h4>
               <div className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-[#EFB621] flex-shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#B78B4E] flex-shrink-0 mt-0.5" />
                 <div className="space-y-2">
                   {emails.map((email, index) => (
                     <a 
                       key={index}
                       href={`mailto:${email}`}
-                      className="block text-gray-300 hover:text-[#EFB621] transition-colors text-sm break-all"
+                      className="block text-gray-300 hover:text-[#B78B4E] transition-colors text-sm break-all"
                     >
                       {email}
                     </a>
@@ -310,7 +310,7 @@ export function Footer() {
         <ScrollReveal direction="up" delay={200}>
           <div className="mt-12">
             <h4 className="text-lg mb-4 flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-[#EFB621]" />
+              <MapPin className="w-5 h-5 text-[#B78B4E]" />
               {language === 'ar' ? 'موقعنا على الخريطة' : 'Find Us on the Map'}
             </h4>
             <div className="rounded-2xl overflow-hidden border border-gray-800 shadow-lg">
@@ -338,7 +338,7 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-2 text-sm">
               <span className="text-gray-400">{t('footer.license')}</span>
-              <span className="bg-[#EFB621] text-gray-900 px-3 py-1 rounded">361</span>
+              <span className="bg-[#B78B4E] text-gray-900 px-3 py-1 rounded">361</span>
               <span className="text-gray-400">{t('footer.ministry')}</span>
             </div>
           </div>

@@ -180,7 +180,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
         style={{ animation: 'slideUp 0.3s ease-out' }}
       >
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#EFB621] to-[#d9a41d] px-8 py-6 relative overflow-hidden">
+        <div className="bg-gradient-to-r from-[#B78B4E] to-[#96703B] px-8 py-6 relative overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0" style={{
               backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
@@ -235,7 +235,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <User className="w-4 h-4 text-[#EFB621]" />
+                      <User className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'الاسم الكامل' : 'Full Name'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -248,7 +248,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     placeholder={language === 'ar' ? 'أدخل اسمك الكامل' : 'Enter your full name'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.fullName ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.fullName && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -262,7 +262,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Mail className="w-4 h-4 text-[#EFB621]" />
+                      <Mail className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'البريد الإلكتروني' : 'Email Address'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -275,7 +275,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     placeholder={language === 'ar' ? 'example@email.com' : 'example@email.com'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.email ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.email && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -289,7 +289,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Phone className="w-4 h-4 text-[#EFB621]" />
+                      <Phone className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'رقم الهاتف' : 'Phone Number'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -302,7 +302,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     placeholder={language === 'ar' ? '05xxxxxxxx' : '05xxxxxxxx'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.phone ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.phone && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -316,7 +316,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <MapPin className="w-4 h-4 text-[#EFB621]" />
+                      <MapPin className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'المدينة' : 'City'}
                     </div>
                   </label>
@@ -326,7 +326,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     value={formData.city}
                     onChange={handleInputChange}
                     placeholder={language === 'ar' ? 'الجبيل، الدمام، الخبر...' : 'Jubail, Dammam, Khobar...'}
-                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#EFB621] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#B78B4E] focus:outline-none transition-colors"
                   />
                 </div>
 
@@ -334,7 +334,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Briefcase className="w-4 h-4 text-[#EFB621]" />
+                      <Briefcase className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'الوظيفة المطلوبة' : 'Position Applied For'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -345,7 +345,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     onChange={handleInputChange}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.position ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   >
                     <option value="">
                       {language === 'ar' ? 'اختر الوظيفة' : 'Select position'}
@@ -368,7 +368,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Calendar className="w-4 h-4 text-[#EFB621]" />
+                      <Calendar className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'سنوات الخبرة' : 'Years of Experience'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -379,7 +379,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     onChange={handleInputChange}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.experience ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   >
                     <option value="">
                       {language === 'ar' ? 'اختر سنوات الخبرة' : 'Select experience'}
@@ -402,7 +402,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <GraduationCap className="w-4 h-4 text-[#EFB621]" />
+                      <GraduationCap className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'المؤهل العلمي' : 'Education Level'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -413,7 +413,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     onChange={handleInputChange}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.education ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   >
                     <option value="">
                       {language === 'ar' ? 'اختر المؤهل العلمي' : 'Select education'}
@@ -437,7 +437,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
               <div className="mt-6">
                 <label className="block text-sm mb-2 text-gray-700">
                   <div className="flex items-center gap-2 mb-2">
-                    <FileText className="w-4 h-4 text-[#EFB621]" />
+                    <FileText className="w-4 h-4 text-[#B78B4E]" />
                     {language === 'ar' ? 'رسالة تعريفية' : 'Cover Letter'}
                   </div>
                 </label>
@@ -449,7 +449,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                   placeholder={language === 'ar' 
                     ? 'اذكر لماذا ترغب في العمل معنا ولماذا أنت الأنسب لهذه الوظيفة...'
                     : 'Tell us why you want to work with us and why you are the best fit for this position...'}
-                  className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#EFB621] focus:outline-none transition-colors resize-none"
+                  className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#B78B4E] focus:outline-none transition-colors resize-none"
                 />
               </div>
 
@@ -457,7 +457,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
               <div className="mt-6">
                 <label className="block text-sm mb-2 text-gray-700">
                   <div className="flex items-center gap-2 mb-2">
-                    <Upload className="w-4 h-4 text-[#EFB621]" />
+                    <Upload className="w-4 h-4 text-[#B78B4E]" />
                     {language === 'ar' ? 'السيرة الذاتية' : 'Upload CV'}
                     <span className="text-red-500">*</span>
                     <span className="text-xs text-gray-500">
@@ -467,7 +467,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 </label>
                 
                 <div className={`border-2 border-dashed rounded-xl p-6 text-center transition-colors ${
-                  errors.cv ? 'border-red-500' : 'border-gray-300 hover:border-[#EFB621]'
+                  errors.cv ? 'border-red-500' : 'border-gray-300 hover:border-[#B78B4E]'
                 }`}>
                   <input
                     ref={cvInputRef}
@@ -481,7 +481,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                     <button
                       type="button"
                       onClick={() => cvInputRef.current?.click()}
-                      className="text-gray-600 hover:text-[#EFB621] transition-colors"
+                      className="text-gray-600 hover:text-[#B78B4E] transition-colors"
                     >
                       <Upload className="w-10 h-10 mx-auto mb-2 text-gray-400" />
                       <p className="text-sm">
@@ -529,7 +529,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="flex-1 bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                  className="flex-1 bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
                   {isSubmitting ? (
                     <>

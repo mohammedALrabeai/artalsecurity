@@ -12,7 +12,7 @@ export function CertificatesSection() {
         {/* Header */}
         <ScrollReveal direction="up" delay={100}>
           <div className="text-center mb-16">
-            <div className="inline-block bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+            <div className="inline-block bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
               {t('certificates.badge')}
             </div>
             <h2 className="text-4xl text-gray-900 mb-4">{t('certificates.title')}</h2>
@@ -24,7 +24,7 @@ export function CertificatesSection() {
 
         {/* Main License — حقيقي وموثّق */}
         <ScrollReveal direction="up" delay={100}>
-          <div className="bg-gradient-to-br from-[#EFB621] to-[#d9a41d] p-8 rounded-2xl text-white mb-8 relative overflow-hidden group hover:shadow-2xl hover:shadow-[#EFB621]/30 transition-all duration-500">
+          <div className="bg-gradient-to-br from-[#B78B4E] to-[#96703B] p-8 rounded-2xl text-white mb-8 relative overflow-hidden group hover:shadow-2xl hover:shadow-[#B78B4E]/30 transition-all duration-500">
             {/* Decorative circles */}
             <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full -mr-20 -mt-20 group-hover:scale-150 transition-transform duration-700" />
             <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full -ml-16 -mb-16 group-hover:scale-150 transition-transform duration-700" />
@@ -55,7 +55,7 @@ export function CertificatesSection() {
               const label = language === 'ar' ? c.labelAr : c.labelEn;
               return (
                 <ScrollReveal key={index} direction="up" delay={(index + 1) * 100}>
-                  <div className="bg-white p-6 rounded-xl border-2 border-gray-200 hover:border-[#EFB621] transition-all duration-500 group hover:shadow-2xl hover:-translate-y-2">
+                  <div className="bg-white p-6 rounded-xl border-2 border-gray-200 hover:border-[#B78B4E] transition-all duration-500 group hover:shadow-2xl hover:-translate-y-2">
                     <div className="aspect-[4/3] bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
                       <img
                         src={c.image}
@@ -77,11 +77,11 @@ export function CertificatesSection() {
 
         {/* Additional Info */}
         <ScrollReveal direction="up" delay={100}>
-          <div className="mt-12 bg-white p-8 rounded-xl border border-gray-200 hover:border-[#EFB621] hover:shadow-xl transition-all duration-500 group">
+          <div className="mt-12 bg-white p-8 rounded-xl border border-gray-200 hover:border-[#B78B4E] hover:shadow-xl transition-all duration-500 group">
             <div className="flex flex-col md:flex-row items-center gap-6">
               <div className="flex-shrink-0">
-                <div className="w-16 h-16 bg-[#EFB621]/10 rounded-xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
-                  <Shield className="w-8 h-8 text-[#EFB621]" />
+                <div className="w-16 h-16 bg-[#B78B4E]/10 rounded-xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                  <Shield className="w-8 h-8 text-[#B78B4E]" />
                 </div>
               </div>
               <div className="flex-1 text-center md:text-left">

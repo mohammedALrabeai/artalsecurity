@@ -46,8 +46,8 @@ export function ServicesIndexPage() {
       <section className="bg-[#0B1F3A] text-white pt-32 pb-16">
         <div className="max-w-5xl mx-auto px-6">
           <div className="flex items-center gap-3 mb-4">
-            <ShieldCheck className="w-9 h-9 text-[#EFB621]" />
-            <span className="text-[#EFB621] font-semibold">{isAr ? 'ترخيص رقم 361' : 'License No. 361'}</span>
+            <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
+            <span className="text-[#B78B4E] font-semibold">{isAr ? 'ترخيص رقم 361' : 'License No. 361'}</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">{isAr ? 'خدماتنا الأمنية المتكاملة' : 'Our Integrated Security Services'}</h1>
           <p className="text-gray-200 text-lg max-w-3xl leading-relaxed">{description}</p>
@@ -57,9 +57,9 @@ export function ServicesIndexPage() {
       <main className="max-w-5xl mx-auto px-6 py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {SERVICES.map((s) => (
-            <Link key={s.slug} to={localePath(`/services/${s.slug}`)} className="group bg-white border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:border-[#EFB621] transition-all">
-              <h2 className="text-lg font-bold text-[#0B1F3A] mb-2 group-hover:text-[#EFB621] transition-colors">{s[language].name}</h2>
-              <span className="inline-flex items-center gap-2 text-[#EFB621] font-semibold text-sm">{isAr ? 'التفاصيل' : 'Details'}<ArrowRight className={`w-4 h-4 ${isAr ? 'rotate-180' : ''}`} /></span>
+            <Link key={s.slug} to={localePath(`/services/${s.slug}`)} className="group bg-white border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:border-[#B78B4E] transition-all">
+              <h2 className="text-lg font-bold text-[#0B1F3A] mb-2 group-hover:text-[#B78B4E] transition-colors">{s[language].name}</h2>
+              <span className="inline-flex items-center gap-2 text-[#B78B4E] font-semibold text-sm">{isAr ? 'التفاصيل' : 'Details'}<ArrowRight className={`w-4 h-4 ${isAr ? 'rotate-180' : ''}`} /></span>
             </Link>
           ))}
         </div>

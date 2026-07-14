@@ -23,7 +23,7 @@ export function LocationPage() {
           <h1 className="text-2xl font-bold text-gray-900 mb-4">
             {isAr ? 'الصفحة غير موجودة' : 'Page not found'}
           </h1>
-          <Link to={localePath('/')} className="text-[#EFB621] underline">
+          <Link to={localePath('/')} className="text-[#B78B4E] underline">
             {isAr ? 'العودة للرئيسية' : 'Back to home'}
           </Link>
         </div>
@@ -105,13 +105,13 @@ export function LocationPage() {
       <section className="bg-[#0B1F3A] text-white pt-32 pb-16">
         <div className="max-w-5xl mx-auto px-6">
           <nav className="text-sm text-gray-300 mb-6">
-            <Link to={localePath('/')} className="hover:text-[#EFB621]">{isAr ? 'الرئيسية' : 'Home'}</Link>
+            <Link to={localePath('/')} className="hover:text-[#B78B4E]">{isAr ? 'الرئيسية' : 'Home'}</Link>
             <span className="mx-2">/</span>
             <span>{c.name}</span>
           </nav>
           <div className="flex items-center gap-3 mb-4">
-            <ShieldCheck className="w-9 h-9 text-[#EFB621]" />
-            <span className="text-[#EFB621] font-semibold">
+            <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
+            <span className="text-[#B78B4E] font-semibold">
               {isAr ? 'ترخيص رقم 361 — الهيئة العليا للأمن الصناعي' : 'License No. 361 — High Authority for Industrial Security'}
             </span>
           </div>
@@ -119,7 +119,7 @@ export function LocationPage() {
           <p className="text-gray-200 text-lg max-w-3xl leading-relaxed">{intro}</p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <QuoteButton />
-            <a href="tel:+966133449993" className="inline-flex items-center gap-2 border border-white/30 hover:border-[#EFB621] hover:text-[#EFB621] text-white rounded-lg px-6 py-3 transition-colors">
+            <a href="tel:+966133449993" className="inline-flex items-center gap-2 border border-white/30 hover:border-[#B78B4E] hover:text-[#B78B4E] text-white rounded-lg px-6 py-3 transition-colors">
               <Phone className="w-5 h-5" />
               {isAr ? 'اتصل بنا الآن' : 'Call us now'}
             </a>
@@ -128,12 +128,12 @@ export function LocationPage() {
       </section>
 
       {/* Trust strip */}
-      <section className="bg-[#EFB621]/10 border-b border-[#EFB621]/30">
+      <section className="bg-[#B78B4E]/10 border-b border-[#B78B4E]/30">
         <div className="max-w-5xl mx-auto px-6 py-5 grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-sm text-[#0B1F3A]">
-          <div className="flex flex-col items-center gap-1"><ShieldCheck className="w-6 h-6 text-[#EFB621]" /><span className="font-semibold">{isAr ? 'ترخيص رقم 361' : 'License No. 361'}</span></div>
-          <div className="flex flex-col items-center gap-1"><MapPin className="w-6 h-6 text-[#EFB621]" /><span className="font-semibold">{c.name}{isAr ? ' وكل المملكة' : ' & all KSA'}</span></div>
-          <div className="flex flex-col items-center gap-1"><Clock className="w-6 h-6 text-[#EFB621]" /><span className="font-semibold">{isAr ? 'عمليات 24/7' : '24/7 operations'}</span></div>
-          <div className="flex flex-col items-center gap-1"><Users className="w-6 h-6 text-[#EFB621]" /><span className="font-semibold">{isAr ? 'كوادر مدرّبة' : 'Trained personnel'}</span></div>
+          <div className="flex flex-col items-center gap-1"><ShieldCheck className="w-6 h-6 text-[#B78B4E]" /><span className="font-semibold">{isAr ? 'ترخيص رقم 361' : 'License No. 361'}</span></div>
+          <div className="flex flex-col items-center gap-1"><MapPin className="w-6 h-6 text-[#B78B4E]" /><span className="font-semibold">{c.name}{isAr ? ' وكل المملكة' : ' & all KSA'}</span></div>
+          <div className="flex flex-col items-center gap-1"><Clock className="w-6 h-6 text-[#B78B4E]" /><span className="font-semibold">{isAr ? 'عمليات 24/7' : '24/7 operations'}</span></div>
+          <div className="flex flex-col items-center gap-1"><Users className="w-6 h-6 text-[#B78B4E]" /><span className="font-semibold">{isAr ? 'كوادر مدرّبة' : 'Trained personnel'}</span></div>
         </div>
       </section>
 
@@ -147,7 +147,7 @@ export function LocationPage() {
             <div className="grid sm:grid-cols-2 gap-4">
               {sectorTypes.map((s) => (
                 <div key={s} className="flex items-center gap-3 bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
-                  <ShieldCheck className="w-5 h-5 text-[#EFB621] flex-shrink-0" />
+                  <ShieldCheck className="w-5 h-5 text-[#B78B4E] flex-shrink-0" />
                   <span className="text-[#0B1F3A]">{s}</span>
                 </div>
               ))}
@@ -162,8 +162,8 @@ export function LocationPage() {
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {SECTORS.map((s) => (
-              <Link key={s.slug} to={localePath(`/sectors/${s.slug}`)} className="group bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:border-[#EFB621] transition-colors">
-                <span className="font-semibold text-[#0B1F3A] group-hover:text-[#EFB621] transition-colors">{s[language].name}</span>
+              <Link key={s.slug} to={localePath(`/sectors/${s.slug}`)} className="group bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:border-[#B78B4E] transition-colors">
+                <span className="font-semibold text-[#0B1F3A] group-hover:text-[#B78B4E] transition-colors">{s[language].name}</span>
               </Link>
             ))}
           </div>
@@ -207,7 +207,7 @@ export function LocationPage() {
           <h2 className="text-xl font-bold text-[#0B1F3A] mb-4">{isAr ? 'مدن أخرى نخدمها' : 'Other cities we serve'}</h2>
           <div className="flex flex-wrap gap-3">
             {others.map((x) => (
-              <Link key={x.slug} to={localePath(`/locations/${x.slug}`)} className="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-[#EFB621] hover:text-[#EFB621] rounded-full px-5 py-2.5 transition-colors text-gray-700">
+              <Link key={x.slug} to={localePath(`/locations/${x.slug}`)} className="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-[#B78B4E] hover:text-[#B78B4E] rounded-full px-5 py-2.5 transition-colors text-gray-700">
                 <ArrowLeft className={`w-4 h-4 ${isAr ? '' : 'rotate-180'}`} />
                 {x[language].name}
               </Link>

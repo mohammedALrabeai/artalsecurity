@@ -18,9 +18,9 @@ export function CareersButton({ variant = 'primary', size = 'md', className = ''
   };
 
   const variantClasses = {
-    primary: 'bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white shadow-lg hover:shadow-2xl hover:shadow-[#EFB621]/50 border-2 border-[#EFB621]',
-    secondary: 'bg-white text-[#EFB621] border-2 border-[#EFB621] shadow-lg hover:bg-[#EFB621] hover:text-white hover:border-[#d9a41d]',
-    outline: 'border-2 border-[#EFB621] text-[#EFB621] bg-white/10 backdrop-blur-sm hover:bg-[#EFB621] hover:text-white shadow-md hover:shadow-xl hover:shadow-[#EFB621]/30',
+    primary: 'bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white shadow-lg hover:shadow-2xl hover:shadow-[#B78B4E]/50 border-2 border-[#B78B4E]',
+    secondary: 'bg-white text-[#B78B4E] border-2 border-[#B78B4E] shadow-lg hover:bg-[#B78B4E] hover:text-white hover:border-[#96703B]',
+    outline: 'border-2 border-[#B78B4E] text-[#B78B4E] bg-white/10 backdrop-blur-sm hover:bg-[#B78B4E] hover:text-white shadow-md hover:shadow-xl hover:shadow-[#B78B4E]/30',
   };
 
   return (

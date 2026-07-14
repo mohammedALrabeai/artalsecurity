@@ -276,7 +276,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
         style={{ animation: 'slideUp 0.3s ease-out' }}
       >
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#EFB621] to-[#d9a41d] px-8 py-6 relative overflow-hidden">
+        <div className="bg-gradient-to-r from-[#B78B4E] to-[#96703B] px-8 py-6 relative overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0" style={{
               backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
@@ -348,7 +348,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <User className="w-4 h-4 text-[#EFB621]" />
+                      <User className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'الاسم الكامل' : 'Full Name'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -361,7 +361,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     placeholder={language === 'ar' ? 'أدخل اسمك الكامل' : 'Enter your full name'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.fullName ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.fullName && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -375,7 +375,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Building2 className="w-4 h-4 text-[#EFB621]" />
+                      <Building2 className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'اسم الشركة' : 'Company Name'}
                     </div>
                   </label>
@@ -385,7 +385,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     value={formData.company}
                     onChange={handleInputChange}
                     placeholder={language === 'ar' ? 'اسم الشركة (اختياري)' : 'Company name (optional)'}
-                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#EFB621] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#B78B4E] focus:outline-none transition-colors"
                   />
                 </div>
 
@@ -393,7 +393,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Mail className="w-4 h-4 text-[#EFB621]" />
+                      <Mail className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'البريد الإلكتروني' : 'Email Address'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -406,7 +406,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     placeholder={language === 'ar' ? 'example@email.com' : 'example@email.com'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.email ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.email && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -420,7 +420,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Phone className="w-4 h-4 text-[#EFB621]" />
+                      <Phone className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'رقم الهاتف' : 'Phone Number'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -433,7 +433,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     placeholder={language === 'ar' ? '05xxxxxxxx' : '05xxxxxxxx'}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.phone ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   />
                   {errors.phone && (
                     <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -447,7 +447,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <Briefcase className="w-4 h-4 text-[#EFB621]" />
+                      <Briefcase className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'نوع الخدمة' : 'Service Type'}
                       <span className="text-red-500">*</span>
                     </div>
@@ -458,7 +458,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     onChange={handleInputChange}
                     className={`w-full px-4 py-3 rounded-xl border-2 ${
                       errors.serviceType ? 'border-red-500' : 'border-gray-200'
-                    } focus:border-[#EFB621] focus:outline-none transition-colors`}
+                    } focus:border-[#B78B4E] focus:outline-none transition-colors`}
                   >
                     <option value="">
                       {language === 'ar' ? 'اختر نوع الخدمة' : 'Select service type'}
@@ -481,7 +481,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <div>
                   <label className="block text-sm mb-2 text-gray-700">
                     <div className="flex items-center gap-2 mb-2">
-                      <MapPin className="w-4 h-4 text-[#EFB621]" />
+                      <MapPin className="w-4 h-4 text-[#B78B4E]" />
                       {language === 'ar' ? 'الموقع / المدينة' : 'Location / City'}
                     </div>
                   </label>
@@ -491,7 +491,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     value={formData.location}
                     onChange={handleInputChange}
                     placeholder={language === 'ar' ? 'الجبيل، الدمام، الخبر...' : 'Jubail, Dammam, Khobar...'}
-                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#EFB621] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-[#B78B4E] focus:outline-none transition-colors"
                   />
                 </div>
               </div>
@@ -500,7 +500,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
               <div className="mt-6">
                 <label className="block text-sm mb-2 text-gray-700">
                   <div className="flex items-center gap-2 mb-2">
-                    <MessageSquare className="w-4 h-4 text-[#EFB621]" />
+                    <MessageSquare className="w-4 h-4 text-[#B78B4E]" />
                     {language === 'ar' ? 'تفاصيل المشروع / الاحتياجات' : 'Project Details / Requirements'}
                     <span className="text-red-500">*</span>
                   </div>
@@ -515,7 +515,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     : 'Mention project details, number of guards needed, area size, special requirements...'}
                   className={`w-full px-4 py-3 rounded-xl border-2 ${
                     errors.message ? 'border-red-500' : 'border-gray-200'
-                  } focus:border-[#EFB621] focus:outline-none transition-colors resize-none`}
+                  } focus:border-[#B78B4E] focus:outline-none transition-colors resize-none`}
                 />
                 {errors.message && (
                   <p className="text-red-500 text-xs mt-1 flex items-center gap-1">
@@ -529,7 +529,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
               <div className="mt-6">
                 <label className="block text-sm mb-2 text-gray-700">
                   <div className="flex items-center gap-2 mb-2">
-                    <Upload className="w-4 h-4 text-[#EFB621]" />
+                    <Upload className="w-4 h-4 text-[#B78B4E]" />
                     {language === 'ar' ? 'إرفاق مستندات' : 'Attach Documents'}
                     <span className="text-xs text-gray-500">
                       ({language === 'ar' ? 'اختياري - حد أقصى 5 ملفات، 5MB لكل ملف' : 'Optional - Max 5 files, 5MB each'})
@@ -537,7 +537,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                   </div>
                 </label>
                 
-                <div className="border-2 border-dashed border-gray-300 rounded-xl p-6 text-center hover:border-[#EFB621] transition-colors">
+                <div className="border-2 border-dashed border-gray-300 rounded-xl p-6 text-center hover:border-[#B78B4E] transition-colors">
                   <input
                     ref={fileInputRef}
                     type="file"
@@ -551,7 +551,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     <button
                       type="button"
                       onClick={() => fileInputRef.current?.click()}
-                      className="text-gray-600 hover:text-[#EFB621] transition-colors"
+                      className="text-gray-600 hover:text-[#B78B4E] transition-colors"
                     >
                       <Upload className="w-10 h-10 mx-auto mb-2 text-gray-400" />
                       <p className="text-sm">
@@ -571,7 +571,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                           className="flex items-center justify-between bg-gray-50 rounded-lg p-3"
                         >
                           <div className="flex items-center gap-3">
-                            <FileText className="w-5 h-5 text-[#EFB621]" />
+                            <FileText className="w-5 h-5 text-[#B78B4E]" />
                             <div className={language === 'ar' ? 'text-right' : 'text-left'}>
                               <p className="text-sm text-gray-900">{file.name}</p>
                               <p className="text-xs text-gray-500">
@@ -592,7 +592,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                         <button
                           type="button"
                           onClick={() => fileInputRef.current?.click()}
-                          className="text-sm text-[#EFB621] hover:text-[#d9a41d] transition-colors"
+                          className="text-sm text-[#B78B4E] hover:text-[#96703B] transition-colors"
                         >
                           + {language === 'ar' ? 'إضافة المزيد' : 'Add More'}
                         </button>
@@ -607,7 +607,7 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="flex-1 bg-gradient-to-r from-[#EFB621] to-[#d9a41d] text-white py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                  className="flex-1 bg-gradient-to-r from-[#B78B4E] to-[#96703B] text-white py-4 rounded-xl hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
                   {isSubmitting ? (
                     <>

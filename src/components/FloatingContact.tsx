@@ -21,8 +21,8 @@ export function FloatingContact() {
       label: language === 'ar' ? 'اتصل بنا' : 'Call Us',
       value: '0133449993',
       href: 'tel:+966133449993',
-      color: 'from-[#EFB621] to-[#d9a41d]',
-      hoverColor: 'hover:shadow-[#EFB621]/50',
+      color: 'from-[#B78B4E] to-[#96703B]',
+      hoverColor: 'hover:shadow-[#B78B4E]/50',
     },
     {
       icon: Phone,
@@ -105,11 +105,11 @@ export function FloatingContact() {
         {/* Main Toggle Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="relative w-16 h-16 bg-gradient-to-br from-[#EFB621] to-[#d9a41d] rounded-full shadow-2xl hover:shadow-[#EFB621]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110"
+          className="relative w-16 h-16 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-full shadow-2xl hover:shadow-[#B78B4E]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110"
         >
           {/* Ripple Effect - Multiple Layers */}
-          <div className="absolute inset-0 rounded-full bg-[#EFB621] animate-ping opacity-20" />
-          <div className="absolute inset-0 rounded-full bg-[#EFB621] animate-ping opacity-10" style={{ animationDelay: '0.5s' }} />
+          <div className="absolute inset-0 rounded-full bg-[#B78B4E] animate-ping opacity-20" />
+          <div className="absolute inset-0 rounded-full bg-[#B78B4E] animate-ping opacity-10" style={{ animationDelay: '0.5s' }} />
           
           {/* Icon */}
           <div className="relative z-10">

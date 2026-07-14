@@ -34,7 +34,7 @@ export function SafetyQualitySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 bg-[#EFB621]/10 text-[#EFB621] px-4 py-2 rounded-full mb-4">
+            <div className="inline-flex items-center gap-2 bg-[#B78B4E]/10 text-[#B78B4E] px-4 py-2 rounded-full mb-4">
               <Shield className="w-5 h-5" />
               <span>{t('safety.badge')}</span>
             </div>
@@ -51,7 +51,7 @@ export function SafetyQualitySection() {
           {/* Image Side */}
           <ScrollReveal delay={0.2}>
             <div className="relative group">
-              <div className="absolute -inset-4 bg-gradient-to-r from-[#EFB621]/20 via-[#FFD700]/20 to-[#EFB621]/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-500" />
+              <div className="absolute -inset-4 bg-gradient-to-r from-[#B78B4E]/20 via-[#CDA86B]/20 to-[#B78B4E]/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-500" />
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <img
                   src={safetyImage}
@@ -68,7 +68,7 @@ export function SafetyQualitySection() {
                     <h3 className="text-white text-2xl mb-2">
                       {t('safety.motto1')}
                     </h3>
-                    <p className="text-[#EFB621] text-xl">
+                    <p className="text-[#B78B4E] text-xl">
                       {t('safety.motto2')}
                     </p>
                   </div>
@@ -81,13 +81,13 @@ export function SafetyQualitySection() {
           <div className="space-y-6">
             {values.map((value, index) => (
               <ScrollReveal key={index} delay={0.1 * (index + 3)}>
-                <div className="group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-[#EFB621]/30">
+                <div className="group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-[#B78B4E]/30">
                   <div className="flex items-start gap-4">
-                    <div className="bg-[#EFB621]/10 p-3 rounded-lg group-hover:bg-[#EFB621] transition-colors duration-300">
-                      <value.icon className="w-6 h-6 text-[#EFB621] group-hover:text-white transition-colors duration-300" />
+                    <div className="bg-[#B78B4E]/10 p-3 rounded-lg group-hover:bg-[#B78B4E] transition-colors duration-300">
+                      <value.icon className="w-6 h-6 text-[#B78B4E] group-hover:text-white transition-colors duration-300" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="text-gray-900 mb-2 group-hover:text-[#EFB621] transition-colors duration-300">
+                      <h3 className="text-gray-900 mb-2 group-hover:text-[#B78B4E] transition-colors duration-300">
                         {value.title}
                       </h3>
                       <p className="text-gray-600">
@@ -103,7 +103,7 @@ export function SafetyQualitySection() {
 
         {/* Stats Banner */}
         <ScrollReveal delay={0.6}>
-          <div className="mt-16 bg-gradient-to-r from-[#EFB621] via-[#FFD700] to-[#EFB621] rounded-2xl p-8 shadow-xl">
+          <div className="mt-16 bg-gradient-to-r from-[#B78B4E] via-[#CDA86B] to-[#B78B4E] rounded-2xl p-8 shadow-xl">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               <div className="text-center">
                 <div className="text-white text-4xl mb-2">100%</div>
