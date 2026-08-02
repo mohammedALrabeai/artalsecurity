@@ -138,9 +138,7 @@ export function CareersModal({ isOpen, onClose, selectedPosition = '' }: Careers
     // Simulate API call
     await new Promise(resolve => setTimeout(resolve, 2000));
 
-    // Here you would send the data to your backend
-    console.log('Career Application:', formData);
-    console.log('CV File:', cvFile);
+    // Here you would send the data to your backend (form data is intentionally not logged to the console).
 
     setIsSubmitting(false);
     setIsSuccess(true);

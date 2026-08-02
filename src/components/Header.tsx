@@ -74,7 +74,7 @@ export function Header() {
               <Shield className="w-8 h-8 text-white" />
             </div>
             <div>
-              <h1 className="text-xl text-gray-900">{t('company.name')}</h1>
+              <p className="text-xl text-gray-900">{t('company.name')}</p>
               <p className="text-sm text-gray-600">{t('company.tagline')}</p>
             </div>
           </Link>
@@ -121,15 +121,18 @@ export function Header() {
           <div className="flex items-center gap-3 lg:hidden">
             <button
               onClick={toggleLanguage}
+              aria-label={language === 'en' ? 'التبديل إلى العربية' : 'Switch to English'}
               className="bg-[#B78B4E] text-white p-2 rounded-lg hover:bg-[#96703B] transition-all duration-300"
             >
-              <Languages className="w-5 h-5" />
+              <Languages className="w-5 h-5" aria-hidden="true" />
             </button>
             <button
               className="text-gray-700"
+              aria-label={language === 'en' ? (isMenuOpen ? 'Close menu' : 'Open menu') : (isMenuOpen ? 'إغلاق القائمة' : 'فتح القائمة')}
+              aria-expanded={isMenuOpen}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
-              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isMenuOpen ? <X className="w-6 h-6" aria-hidden="true" /> : <Menu className="w-6 h-6" aria-hidden="true" />}
             </button>
           </div>
         </div>

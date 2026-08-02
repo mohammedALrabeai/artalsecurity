@@ -117,6 +117,8 @@ export function FAQSection() {
               <div className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden">
                 <button
                   onClick={() => toggleFAQ(index)}
+                  aria-expanded={openIndex === index}
+                  aria-controls={`faq-panel-${index}`}
                   className="w-full px-6 py-5 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors"
                 >
                   <span className="text-lg text-gray-900 flex-1">
@@ -130,6 +132,8 @@ export function FAQSection() {
                 </button>
                 
                 <div
+                  id={`faq-panel-${index}`}
+                  role="region"
                   className={`overflow-hidden transition-all duration-300 ${
                     openIndex === index ? 'max-h-96' : 'max-h-0'
                   }`}

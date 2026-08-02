@@ -141,7 +141,6 @@ export function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
 
       if (response.ok && data.success) {
         // Success (201)
-        console.log('Quote request submitted successfully:', data);
         setIsSubmitting(false);
         setIsSuccess(true);
 

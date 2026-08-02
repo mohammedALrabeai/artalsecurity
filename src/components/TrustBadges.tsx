@@ -50,7 +50,7 @@ export function TrustBadges() {
                 <div className={`w-14 h-14 bg-gradient-to-br ${badge.color} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
                   <badge.icon className="w-7 h-7 text-white" />
                 </div>
-                <h3 className="text-lg mb-1 text-gray-900">{badge.title}</h3>
+                <h2 className="text-lg mb-1 text-gray-900">{badge.title}</h2>
                 <p className="text-sm text-gray-600">{badge.desc}</p>
               </div>
             </ScrollReveal>
