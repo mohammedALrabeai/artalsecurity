@@ -84,7 +84,7 @@ export function OperationsControlSection() {
                     <feature.icon className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <h4 className="text-gray-900 mb-1">{feature.title}</h4>
+                    <h3 className="text-gray-900 mb-1">{feature.title}</h3>
                     <p className="text-gray-600">{feature.description}</p>
                   </div>
                 </div>
@@ -103,7 +103,7 @@ export function OperationsControlSection() {
               <div className="w-12 h-12 bg-[#B78B4E]/10 rounded-lg flex items-center justify-center mb-4">
                 <feature.icon className="w-6 h-6 text-[#B78B4E]" />
               </div>
-              <h4 className="text-lg text-gray-900 mb-2">{feature.title}</h4>
+              <h3 className="text-lg text-gray-900 mb-2">{feature.title}</h3>
               <p className="text-gray-600">{feature.description}</p>
             </div>
           ))}

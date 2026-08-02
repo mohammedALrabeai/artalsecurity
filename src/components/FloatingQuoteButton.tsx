@@ -12,10 +12,11 @@ export function FloatingQuoteButton() {
     return (
       <button
         onClick={() => setIsMinimized(false)}
+        aria-label={language === 'ar' ? 'احصل على عرض سعر مجاني' : 'Get a free quote'}
         className={`fixed ${language === 'ar' ? 'right-6 md:right-8' : 'left-6 md:left-8'} bottom-40 z-40 w-14 h-14 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-full shadow-2xl hover:shadow-[#B78B4E]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110`}
         style={{ animation: 'float 3s ease-in-out infinite' }}
       >
-        <FileText className="w-6 h-6 text-white group-hover:rotate-12 transition-transform" />
+        <FileText className="w-6 h-6 text-white group-hover:rotate-12 transition-transform" aria-hidden="true" />
         <div className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white animate-pulse" />
       </button>
     );
@@ -32,9 +33,10 @@ export function FloatingQuoteButton() {
           {/* Close/Minimize Button */}
           <button
             onClick={() => setIsMinimized(true)}
+            aria-label={language === 'ar' ? 'تصغير بطاقة عرض السعر' : 'Minimize quote card'}
             className="absolute top-2 right-2 w-6 h-6 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors z-10"
           >
-            <X className="w-4 h-4 text-white" />
+            <X className="w-4 h-4 text-white" aria-hidden="true" />
           </button>
 
           {/* Shimmer Effect */}

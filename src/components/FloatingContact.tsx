@@ -105,6 +105,10 @@ export function FloatingContact() {
         {/* Main Toggle Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
+          aria-expanded={isOpen}
+          aria-label={isOpen
+            ? (language === 'ar' ? 'إغلاق قائمة التواصل' : 'Close contact menu')
+            : (language === 'ar' ? 'تواصل معنا' : 'Contact us')}
           className="relative w-16 h-16 bg-gradient-to-br from-[#B78B4E] to-[#96703B] rounded-full shadow-2xl hover:shadow-[#B78B4E]/60 flex items-center justify-center group transition-all duration-300 hover:scale-110"
         >
           {/* Ripple Effect - Multiple Layers */}
