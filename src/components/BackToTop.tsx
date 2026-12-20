@@ -32,7 +32,7 @@ export function BackToTop() {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 z-50 group bg-[#B78B4E] text-white p-4 rounded-full shadow-2xl hover:shadow-[#B78B4E]/50 transition-all duration-300 hover:scale-110 hover:rotate-12"
+          className="hidden md:block fixed bottom-8 right-8 z-50 group bg-[#B78B4E] text-white p-4 rounded-full shadow-2xl hover:shadow-[#B78B4E]/50 transition-all duration-300 hover:scale-110 hover:rotate-12"
           aria-label="Back to top"
         >
           <ArrowUp className="w-6 h-6 group-hover:animate-bounce" />

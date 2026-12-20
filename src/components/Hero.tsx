@@ -63,7 +63,6 @@ export function Hero() {
     "/images/artal_security12.webp",
     "/images/artal_security15.webp",
     "/images/artal_security18.webp",
-    "/images/artal_security21.webp",
     "/images/artal_security2.webp",
     "/images/artal_security4.webp",
     "/images/artal_security5.webp",
@@ -176,43 +175,38 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="text-5xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight">
             {t("hero.title")}
           </h1>
 
-          <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+          <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
             {t("hero.description")}
           </p>
 
           <div className="flex flex-wrap gap-4 mb-16">
+            <QuoteButton size="lg" />
             <a
               href="#services"
-              className="inline-flex items-center gap-2 bg-[#B78B4E] text-gray-900 px-8 py-4 rounded-lg hover:bg-[#B78B4E]/90 transition-all duration-300 hover:shadow-2xl hover:shadow-[#B78B4E]/50 hover:scale-105 group"
+              className="inline-flex items-center gap-2 bg-white/10 text-white border border-white/30 px-8 py-4 rounded-lg hover:bg-white/20 transition-all duration-300 backdrop-blur-sm hover:scale-105 group"
             >
               {t("hero.cta.services")}
-              <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 bg-white/10 text-white border border-white/30 px-8 py-4 rounded-lg hover:bg-white/20 transition-all duration-300 backdrop-blur-sm hover:scale-105"
-            >
-              {t("hero.cta.contact")}
+              <ChevronRight className={`w-5 h-5 transition-transform ${language === 'ar' ? 'rotate-180' : ''}`} />
             </a>
           </div>
 
           {/* Stats Section */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div className="grid grid-cols-3 gap-3 sm:gap-6">
             {stats.map((stat, index) => (
               <div
                 key={index}
-                className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-3 sm:p-6 hover:bg-white/15 transition-all duration-300 hover:scale-105 hover:shadow-xl"
               >
                 <div className="flex items-center gap-4">
-                  <div className="bg-[#B78B4E] p-3 rounded-lg">
+                  <div className="hidden sm:block bg-[#B78B4E] p-3 rounded-lg">
                     <stat.icon className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <div className="text-3xl text-white mb-1">
+                    <div className="text-2xl sm:text-3xl text-white mb-1">
                       {/^\d+$/.test(stat.value) ? (
                         <AnimatedCounter
                           end={parseInt(stat.value, 10)}
@@ -223,7 +217,7 @@ export function Hero() {
                         <span>{stat.value}{stat.suffix}</span>
                       )}
                     </div>
-                    <div className="text-sm text-gray-300">
+                    <div className="text-xs sm:text-sm text-gray-300">
                       {t("language") === "ar"
                         ? stat.label.ar
                         : stat.label.en}

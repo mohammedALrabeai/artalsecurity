@@ -76,8 +76,11 @@ export function Header() {
               className={`h-12 w-auto transition-all duration-300 ${isScrolled ? 'scale-90' : 'scale-100'}`}
             />
             <div>
-              <p className="text-xl text-gray-900">{t('company.name')}</p>
-              <p className="text-sm text-gray-600">{t('company.tagline')}</p>
+              <p className="hidden sm:block text-xl text-gray-900">{t('company.name')}</p>
+              <p className="sm:hidden text-lg font-semibold text-gray-900">
+                {language === 'ar' ? 'أرتال للحراسات الأمنية' : 'Artal Security'}
+              </p>
+              <p className="hidden sm:block text-sm text-gray-600">{t('company.tagline')}</p>
             </div>
           </Link>
 

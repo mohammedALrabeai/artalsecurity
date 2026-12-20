@@ -17,19 +17,19 @@ export function TrustBadges() {
       icon: Award,
       title: language === 'ar' ? 'أمن صناعي' : 'Industrial Security',
       desc: language === 'ar' ? 'الهيئة العليا للأمن الصناعي' : 'High Commission for Industrial Security (HCIS)',
-      color: 'from-blue-500 to-blue-600',
+      color: 'from-[#B78B4E] to-[#96703B]',
     },
     {
       icon: MapPin,
       title: language === 'ar' ? 'تغطية وطنية' : 'Nationwide Coverage',
       desc: language === 'ar' ? 'جميع مناطق المملكة' : 'All regions of Saudi Arabia',
-      color: 'from-green-500 to-green-600',
+      color: 'from-[#B78B4E] to-[#96703B]',
     },
     {
       icon: Clock,
       title: language === 'ar' ? 'عمليات 24/7' : '24/7 Operations',
       desc: language === 'ar' ? 'غرفة عمليات ومراقبة' : 'Operations & monitoring room',
-      color: 'from-purple-500 to-purple-600',
+      color: 'from-[#B78B4E] to-[#96703B]',
     },
   ];
 

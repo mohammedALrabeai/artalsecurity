@@ -62,10 +62,16 @@ export function KeywordLinks() {
 
   return (
     <section className="pt-10 mt-10 border-t border-gray-800" aria-label={isAr ? 'روابط خدمات الحراسة' : 'Security service links'}>
-      <h2 className="text-sm font-semibold text-gray-300 mb-4">
-        {isAr ? 'خدمات الحراسة الأمنية — روابط سريعة' : 'Security Guarding Services — Quick Links'}
-      </h2>
-      <div className="flex flex-wrap gap-2">
+      {/* Collapsed by default: the links stay in the HTML for crawlers but no longer
+          fill a screen and a half on phones. */}
+      <details className="group">
+        <summary className="cursor-pointer list-none inline-flex items-center gap-2 text-sm font-semibold text-gray-300 hover:text-[#B78B4E]">
+          <h2 className="text-sm font-semibold">
+            {isAr ? 'خدمات الحراسة الأمنية — روابط سريعة' : 'Security Guarding Services — Quick Links'}
+          </h2>
+          <span aria-hidden="true" className="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+      <div className="flex flex-wrap gap-2 mt-4">
         {KEYWORDS.map((k, i) => (
           <Link
             key={i}
@@ -76,6 +82,7 @@ export function KeywordLinks() {
           </Link>
         ))}
       </div>
+      </details>
     </section>
   );
 }

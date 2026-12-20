@@ -6,7 +6,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { BackToTop } from './components/BackToTop';
 import { FloatingContact } from './components/FloatingContact';
-import { FloatingQuoteButton } from './components/FloatingQuoteButton';
+import { MobileActionBar } from './components/MobileActionBar';
 
 /**
  * Root layout — language is derived from the URL (/ar prefix) so each route
@@ -21,7 +21,7 @@ export function Layout() {
   return (
     <LanguageProvider initialLanguage={initialLanguage}>
       <GlobalSchema />
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white pb-16 md:pb-0">
         <Header />
         <Outlet />
         <Footer />
@@ -30,7 +30,7 @@ export function Layout() {
             <>
               <BackToTop />
               <FloatingContact />
-              <FloatingQuoteButton />
+              <MobileActionBar />
             </>
           )}
         </ClientOnly>

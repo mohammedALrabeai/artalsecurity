@@ -3,7 +3,7 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 import { useLanguage } from '../context/LanguageContext';
 
 export function MaintenanceSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const services = [
     {
@@ -74,15 +74,15 @@ export function MaintenanceSection() {
             </div>
 
             <div className="mt-8 flex flex-wrap gap-4">
-              <div className="flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-lg">
+              <div className="flex items-center gap-2 bg-[#B78B4E]/10 text-[#96703B] px-4 py-2 rounded-lg">
                 <Package className="w-5 h-5" />
                 <span>{t('maint.supply')}</span>
               </div>
-              <div className="flex items-center gap-2 bg-blue-50 text-blue-700 px-4 py-2 rounded-lg">
+              <div className="flex items-center gap-2 bg-[#B78B4E]/10 text-[#96703B] px-4 py-2 rounded-lg">
                 <Wrench className="w-5 h-5" />
                 <span>{t('maint.installation')}</span>
               </div>
-              <div className="flex items-center gap-2 bg-purple-50 text-purple-700 px-4 py-2 rounded-lg">
+              <div className="flex items-center gap-2 bg-[#B78B4E]/10 text-[#96703B] px-4 py-2 rounded-lg">
                 <Shield className="w-5 h-5" />
                 <span>{t('maint.maintenance')}</span>
               </div>
@@ -91,37 +91,44 @@ export function MaintenanceSection() {
 
           {/* Image Grid */}
           <div className="grid grid-cols-2 gap-4">
-            {/* Image Placeholder 1 */}
+            {/* Photo 1 */}
             <div className="aspect-square bg-gray-100 rounded-xl overflow-hidden">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1566060475410-1159300f046f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjY3R2JTIwc3VydmVpbGxhbmNlJTIwY2FtZXJhfGVufDF8fHx8MTc2NTc5OTE1Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="CCTV Camera"
+                src="/images/artal_security18-800.webp"
+                alt={language === 'ar' ? 'حارس أرتال يدير جهاز تفتيش الحقائب بالأشعة عند مدخل منشأة' : 'Artal guard operating an X-ray baggage scanner at a facility entrance'}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
             
-            {/* Image Placeholder 2 */}
-            <div className="aspect-square bg-gray-100 rounded-xl flex items-center justify-center">
-              <div className="text-center">
-                <Camera className="w-12 h-12 text-gray-400 mx-auto mb-2" />
-                <p className="text-sm text-gray-500">Service Image</p>
-              </div>
+            {/* Photo 2 */}
+            <div className="aspect-square bg-gray-100 rounded-xl overflow-hidden">
+              <ImageWithFallback
+                src="/images/artal_security9-800.webp"
+                alt={language === 'ar' ? 'حارس أرتال يفتّش مركبة عند بوابة موقع صناعي' : 'Artal guard inspecting a vehicle at an industrial site gate'}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
             
-            {/* Image Placeholder 3 */}
-            <div className="aspect-square bg-gray-100 rounded-xl flex items-center justify-center">
-              <div className="text-center">
-                <Shield className="w-12 h-12 text-gray-400 mx-auto mb-2" />
-                <p className="text-sm text-gray-500">Service Image</p>
-              </div>
+            {/* Photo 3 */}
+            <div className="aspect-square bg-gray-100 rounded-xl overflow-hidden">
+              <ImageWithFallback
+                src="/images/artal_security3-800.webp"
+                alt={language === 'ar' ? 'نقطة تفتيش مركبات تديرها أرتال عند مدخل موقع' : 'Artal-run vehicle checkpoint at a site entrance'}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
             
-            {/* Image Placeholder 4 */}
-            <div className="aspect-square bg-gray-100 rounded-xl flex items-center justify-center">
-              <div className="text-center">
-                <Wrench className="w-12 h-12 text-gray-400 mx-auto mb-2" />
-                <p className="text-sm text-gray-500">Service Image</p>
-              </div>
+            {/* Photo 4 */}
+            <div className="aspect-square bg-gray-100 rounded-xl overflow-hidden">
+              <ImageWithFallback
+                src="/images/artal_security6-800.webp"
+                alt={language === 'ar' ? 'حارس أرتال يتحقق من تصريح مركبة ليلاً' : 'Artal guard checking a vehicle permit at night'}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

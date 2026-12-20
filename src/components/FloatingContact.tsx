@@ -29,16 +29,16 @@ export function FloatingContact() {
       label: language === 'ar' ? 'هاتف بديل' : 'Alternative',
       value: '0133612002',
       href: 'tel:+966133612002',
-      color: 'from-blue-500 to-blue-600',
-      hoverColor: 'hover:shadow-blue-500/50',
+      color: 'from-gray-800 to-gray-900',
+      hoverColor: 'hover:shadow-gray-500/50',
     },
     {
       icon: Mail,
       label: language === 'ar' ? 'راسلنا' : 'Email Us',
       value: 'info@artalgroup.net',
       href: 'mailto:info@artalgroup.net',
-      color: 'from-purple-500 to-purple-600',
-      hoverColor: 'hover:shadow-purple-500/50',
+      color: 'from-gray-800 to-gray-900',
+      hoverColor: 'hover:shadow-gray-500/50',
     },
   ];
 
@@ -46,7 +46,7 @@ export function FloatingContact() {
     <>
       {/* Floating Button */}
       <div 
-        className={`fixed ${language === 'ar' ? 'left-6 md:left-8' : 'right-6 md:right-8'} bottom-24 z-50`}
+        className={`hidden md:block fixed ${language === 'ar' ? 'left-8' : 'right-8'} bottom-24 z-50`}
         style={{ 
           animation: 'float 3s ease-in-out infinite',
         }}
@@ -124,15 +124,6 @@ export function FloatingContact() {
             )}
           </div>
 
-          {/* Notification Dot with Pulse */}
-          {!isOpen && (
-            <div className="absolute -top-1 -right-1">
-              <div className="relative w-4 h-4">
-                <div className="absolute inset-0 bg-red-500 rounded-full animate-ping opacity-75" />
-                <div className="relative w-4 h-4 bg-red-500 rounded-full border-2 border-white" />
-              </div>
-            </div>
-          )}
         </button>
 
         {/* Tooltip */}

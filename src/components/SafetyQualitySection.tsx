@@ -103,7 +103,7 @@ export function SafetyQualitySection() {
 
         {/* Stats Banner */}
         <ScrollReveal delay={0.6}>
-          <div className="mt-16 bg-gradient-to-r from-[#B78B4E] via-[#CDA86B] to-[#B78B4E] rounded-2xl p-8 shadow-xl">
+          <div className="mt-16 bg-[#0B1F3A] rounded-2xl p-8 shadow-xl">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               <div className="text-center">
                 <div className="text-white text-4xl mb-2">100%</div>

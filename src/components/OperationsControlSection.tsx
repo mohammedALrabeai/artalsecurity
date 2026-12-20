@@ -3,7 +3,7 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 import { useLanguage } from '../context/LanguageContext';
 
 export function OperationsControlSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const features = [
     {
@@ -57,12 +57,13 @@ export function OperationsControlSection() {
           <div className="relative order-2 lg:order-1">
             <div className="aspect-[4/3] rounded-2xl overflow-hidden">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1715869428589-366729e7fdcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzZWN1cml0eSUyMGNvbnRyb2wlMjByb29tfGVufDF8fHx8MTc2NTcxMjI3OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="Operations Control Center"
+                src="/images/artal_security8-800.webp"
+                alt={language === 'ar' ? 'مشرف عمليات أرتال يتابع التقارير في مكتب الموقع' : 'Artal operations supervisor logging site reports'}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -top-6 -right-6 bg-gray-900 text-white p-6 rounded-xl shadow-2xl">
+            <div className="absolute top-4 right-4 lg:-top-6 lg:-right-6 bg-gray-900 text-white p-6 rounded-xl shadow-2xl">
               <div className="flex items-center gap-3 mb-2">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
                 <span className="text-sm">{t('ops.live')}</span>

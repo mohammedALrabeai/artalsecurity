@@ -9,6 +9,8 @@ import { SERVICES } from '../data/services';
 import { STATS } from '../data/settings';
 import { REFERENCES, isDirect } from '../data/references';
 import { ReferenceList } from '../components/ReferenceList';
+import { SafetyQualitySection } from '../components/SafetyQualitySection';
+import { SecurityDepartmentSection } from '../components/SecurityDepartmentSection';
 
 const SITE = 'https://artalsecurity.com';
 
@@ -285,6 +287,13 @@ export function AboutPage() {
           </div>
         </section>
 
+      </main>
+
+      {/* Values, safety culture and training (moved here from the home page) */}
+      <SafetyQualitySection />
+      <SecurityDepartmentSection />
+
+      <div className="max-w-5xl mx-auto px-6 py-16">
         {/* CTA */}
         <section className="bg-[#0B1F3A] text-white rounded-2xl p-10 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">
@@ -308,7 +317,7 @@ export function AboutPage() {
             </a>
           </p>
         </section>
-      </main>
+      </div>
     </>
   );
 }

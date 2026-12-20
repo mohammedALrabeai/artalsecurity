@@ -3,7 +3,7 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 import { useLanguage } from '../context/LanguageContext';
 
 export function SecurityStrategiesSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const strategies = [
     {
@@ -90,8 +90,9 @@ export function SecurityStrategiesSection() {
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1759310347581-b3eb0a385ef9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwc2VjdXJpdHklMjBmYWNpbGl0eXxlbnwxfHx8fDE3NjU3OTkxNTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="Security Planning"
+                src="/images/artal_security7-800.webp"
+                alt={language === 'ar' ? 'نقطة تفتيش معدات السلامة في مشروع الأمونيا 3 بإشراف أرتال' : 'Artal PPE checkpoint at the Ammonia-3 project site'}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>

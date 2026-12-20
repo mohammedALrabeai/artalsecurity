@@ -51,12 +51,12 @@ export function StatsSection() {
   // الأرقام تأتي من الإعدادات (content/settings.json) — قابلة للتعديل من /admin
   const icons = [Building2, Users, Award, Clock, Shield, TrendingUp];
   const colors = [
-    'from-blue-500 to-blue-600',
-    'from-green-500 to-green-600',
     'from-[#B78B4E] to-[#96703B]',
-    'from-red-500 to-red-600',
-    'from-purple-500 to-purple-600',
-    'from-emerald-500 to-emerald-600',
+    'from-[#B78B4E] to-[#96703B]',
+    'from-[#B78B4E] to-[#96703B]',
+    'from-[#B78B4E] to-[#96703B]',
+    'from-[#B78B4E] to-[#96703B]',
+    'from-[#B78B4E] to-[#96703B]',
   ];
   const stats = STATS.map((s, i) => ({
     icon: icons[i % icons.length],
@@ -71,7 +71,7 @@ export function StatsSection() {
       {/* Animated Background */}
       <div className="absolute inset-0">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#B78B4E] rounded-full blur-3xl opacity-20 animate-pulse" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-20 animate-pulse" style={{ animationDelay: '1s' }} />
+        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#B78B4E] rounded-full blur-3xl opacity-20 animate-pulse" style={{ animationDelay: '1s' }} />
       </div>
 
       {/* Grid Pattern */}

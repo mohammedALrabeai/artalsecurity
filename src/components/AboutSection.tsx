@@ -60,7 +60,7 @@ export function AboutSection() {
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 bg-gradient-to-br from-[#B78B4E] to-[#96703B] text-white p-6 rounded-xl shadow-2xl hover:shadow-[#B78B4E]/50 hover:scale-105 transition-all duration-300">
+              <div className="absolute -bottom-6 right-4 lg:-right-6 bg-gradient-to-br from-[#B78B4E] to-[#96703B] text-white p-4 lg:p-6 rounded-xl shadow-2xl hover:shadow-[#B78B4E]/50 hover:scale-105 transition-all duration-300">
                 <div className="text-3xl mb-1">{t('about.years')}</div>
                 <div className="text-2xl">{t('about.excellence')}</div>
               </div>
