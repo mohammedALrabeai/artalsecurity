@@ -19,6 +19,7 @@ function walk(dir) {
 const locs = walk(BUILD)
   .map((f) => relative(BUILD, f).replace(/\\/g, '/').replace(/\.html$/, ''))
   .filter((r) => !r.startsWith('admin')) // لوحة الإدارة لا تُفهرَس
+  .filter((r) => r !== 'careers' && r !== 'ar/careers') // تحويل 301 إلى jobs.artalsecurity.com
   .map((r) => (r === 'index' ? '' : r))
   .map((r) => (r === '' ? `${BASE}/` : `${BASE}/${r}`))
   .sort();

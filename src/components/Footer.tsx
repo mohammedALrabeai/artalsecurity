@@ -17,11 +17,12 @@ export function Footer() {
 
   const footerLinks = {
     company: [
-      { label: t('footer.about'), href: '#about', type: 'anchor' },
+      { label: t('footer.about'), href: '/about', type: 'route' },
+      { label: language === 'ar' ? 'اطلب عرض سعر' : 'Request a Quote', href: '/contact', type: 'route' },
       { label: t('footer.vision'), href: '#vision', type: 'anchor' },
       { label: t('footer.experience'), href: '#experience', type: 'anchor' },
       { label: language === 'ar' ? 'المدوّنة' : 'Blog', href: '/blog', type: 'route' },
-      { label: t('nav.careers'), href: '/careers', type: 'route' },
+      { label: language === 'ar' ? 'بوابة التوظيف' : 'Careers Portal', href: 'https://jobs.artalsecurity.com/', type: 'external' },
       { label: t('footer.certificates'), href: '#certificates', type: 'anchor' },
     ],
     // قطاعات العملاء — روابط داخلية لصفحات الهبوط (تظهر في كل الصفحات)

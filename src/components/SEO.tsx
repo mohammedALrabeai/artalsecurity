@@ -13,6 +13,8 @@ interface SEOProps {
   path?: string;
   /** JSON-LD structured data — single object or array of objects */
   jsonLd?: object | object[];
+  /** يمنع الفهرسة (صفحات التحويل/الاحتياط) */
+  noindex?: boolean;
 }
 
 /**
@@ -26,6 +28,7 @@ export function SEO({
   ogImage = 'https://artalsecurity.com/images/artal_security3.jpg',
   path = '/',
   jsonLd,
+  noindex = false,
 }: SEOProps) {
   const { language } = useLanguage();
   const dir = language === 'ar' ? 'rtl' : 'ltr';
@@ -49,6 +52,7 @@ export function SEO({
       {description && <meta name="twitter:description" content={description} />}
 
       {keywords && <meta name="keywords" content={keywords} />}
+      {noindex && <meta name="robots" content="noindex, follow" />}
 
       <meta property="og:type" content="website" />
       <meta property="og:url" content={canonical} />

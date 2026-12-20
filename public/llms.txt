@@ -5,7 +5,9 @@
 ## Company
 
 - [Home](https://artalsecurity.com/): Overview of Artal Unified Security Services and its security solutions in Saudi Arabia.
-- [Careers](https://artalsecurity.com/careers): Join Artal — security and administrative career opportunities.
+- [About Artal](https://artalsecurity.com/about): Company identity, Ministry of Interior license No. 361, Jubail headquarters, vision, mission, field experience and how Artal builds a security plan.
+- [Request a quote / Contact](https://artalsecurity.com/contact): Quote request form plus phone, WhatsApp, email and head-office details for facilities that need security guarding.
+- [Careers portal](https://jobs.artalsecurity.com/): Security-guard job applications are handled on the dedicated recruitment site.
 - [Arabic site (الموقع بالعربية)](https://artalsecurity.com/ar): Full Arabic version of the website.
 
 ## Services

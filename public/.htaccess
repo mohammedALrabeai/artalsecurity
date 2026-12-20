@@ -6,6 +6,9 @@
   # If you deploy under a subfolder, change this (example: /my-app/)
   RewriteBase /
 
+  # التوظيف انتقل إلى بوابة التوظيف المستقلة
+  RewriteRule ^(ar/)?careers/?$ https://jobs.artalsecurity.com/ [R=301,L]
+
   # Serve existing files/directories as-is
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d

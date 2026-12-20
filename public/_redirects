@@ -1,0 +1,5 @@
+# التوظيف انتقل إلى بوابة التوظيف المستقلة (Cloudflare Workers/Pages static assets)
+/careers      https://jobs.artalsecurity.com/  301
+/careers/     https://jobs.artalsecurity.com/  301
+/ar/careers   https://jobs.artalsecurity.com/  301
+/ar/careers/  https://jobs.artalsecurity.com/  301

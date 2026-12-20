@@ -2,6 +2,8 @@ import type { RouteRecord } from 'vite-react-ssg';
 import { Layout } from './Layout';
 import { HomePage } from './pages/HomePage';
 import { CareersPage } from './pages/CareersPage';
+import { AboutPage } from './pages/AboutPage';
+import { ContactPage } from './pages/ContactPage';
 import { SectorPage } from './pages/SectorPage';
 import { SectorsIndexPage } from './pages/SectorsIndexPage';
 import { LocationPage } from './pages/LocationPage';
@@ -30,6 +32,8 @@ export const routes: RouteRecord[] = [
     children: [
       { index: true, id: 'en-home', Component: HomePage },
       { path: 'careers', id: 'en-careers', Component: CareersPage },
+      { path: 'about', id: 'en-about', Component: AboutPage },
+      { path: 'contact', id: 'en-contact', Component: ContactPage },
       { path: 'services', id: 'en-services-index', Component: ServicesIndexPage },
       {
         path: 'services/:slug',
@@ -66,6 +70,8 @@ export const routes: RouteRecord[] = [
     children: [
       { index: true, id: 'ar-home', Component: HomePage },
       { path: 'careers', id: 'ar-careers', Component: CareersPage },
+      { path: 'about', id: 'ar-about', Component: AboutPage },
+      { path: 'contact', id: 'ar-contact', Component: ContactPage },
       { path: 'services', id: 'ar-services-index', Component: ServicesIndexPage },
       {
         path: 'services/:slug',
