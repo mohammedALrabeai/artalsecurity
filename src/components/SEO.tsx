@@ -25,7 +25,7 @@ export function SEO({
   title,
   description,
   keywords,
-  ogImage = 'https://artalsecurity.com/images/artal_security3.jpg',
+  ogImage = 'https://artalsecurity.com/images/og-image.jpg',
   path = '/',
   jsonLd,
   noindex = false,
@@ -57,6 +57,7 @@ export function SEO({
       <meta property="og:type" content="website" />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={ogImage} />
+      <meta property="og:image:alt" content={language === 'ar' ? 'شعار شركة أرتال الموحدة للحراسات الأمنية' : 'Artal Unified Security Services Co. logo'} />
       <meta property="og:site_name" content="Artal Unified Security Services" />
       <meta property="og:locale" content={language === 'ar' ? 'ar_SA' : 'en_US'} />
       <meta property="og:locale:alternate" content={language === 'ar' ? 'en_US' : 'ar_SA'} />

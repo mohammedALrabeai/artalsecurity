@@ -1,4 +1,4 @@
-import { Shield, Menu, X, Languages } from 'lucide-react';
+import { Menu, X, Languages } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useLanguage, useLocalePath, swapLocalePath } from '../context/LanguageContext';
@@ -68,11 +68,13 @@ export function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link to={localePath('/')} className="flex items-center gap-3">
-            <div className={`bg-[#B78B4E] p-2 rounded-lg transition-all duration-300 ${
-              isScrolled ? 'scale-90' : 'scale-100'
-            }`}>
-              <Shield className="w-8 h-8 text-white" />
-            </div>
+            <img
+              src="/images/mark.png"
+              alt=""
+              width={243}
+              height={323}
+              className={`h-12 w-auto transition-all duration-300 ${isScrolled ? 'scale-90' : 'scale-100'}`}
+            />
             <div>
               <p className="text-xl text-gray-900">{t('company.name')}</p>
               <p className="text-sm text-gray-600">{t('company.tagline')}</p>

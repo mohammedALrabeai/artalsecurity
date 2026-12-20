@@ -1,4 +1,4 @@
-import { Shield, Phone, Mail, MapPin, Youtube } from 'lucide-react';
+import { Phone, Mail, MapPin, Youtube } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage, useLocalePath } from '../context/LanguageContext';
 import { ScrollReveal } from './ScrollReveal';
@@ -121,9 +121,7 @@ export function Footer() {
           <ScrollReveal direction="up" delay={100}>
             <div>
               <div className="flex items-center gap-3 mb-6">
-                <div className="bg-[#B78B4E] p-2 rounded-lg">
-                  <Shield className="w-8 h-8 text-white" />
-                </div>
+                <img src="/images/mark-light.png" alt="" width={266} height={353} loading="lazy" className="h-14 w-auto" />
                 <div>
                   <h3 className="text-xl">{t('company.name')}</h3>
                   <p className="text-sm text-gray-400">{t('company.tagline')}</p>
