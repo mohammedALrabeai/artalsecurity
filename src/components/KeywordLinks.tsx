@@ -16,6 +16,9 @@ const KEYWORDS: { ar: string; en: string; path: string }[] = [
   { ar: 'خدمات أمن وسلامة', en: 'Security & safety services', path: '/' },
   { ar: 'شركة حراسات أمنية مرخصة', en: 'Authorized security firm', path: '/' },
 
+  { ar: 'مشاريع حراسة أمنية منفذة', en: 'Completed security projects', path: '/projects' },
+  { ar: 'حراسة مشاريع أرامكو', en: 'Security for Aramco projects', path: '/projects' },
+
   // صناعي
   { ar: 'حراسات أمنية صناعية', en: 'Industrial security guarding', path: '/sectors/industrial' },
   { ar: 'حراسة مصانع', en: 'Factory security', path: '/sectors/industrial' },

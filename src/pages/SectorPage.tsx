@@ -4,6 +4,8 @@ import { SEO } from '../components/SEO';
 import { QuoteButton } from '../components/QuoteButton';
 import { useLanguage, useLocalePath } from '../context/LanguageContext';
 import { SECTORS } from '../data/sectors';
+import { referencesForSector } from '../data/references';
+import { ReferenceList } from '../components/ReferenceList';
 
 const SITE = 'https://artalsecurity.com';
 
@@ -166,6 +168,11 @@ export function SectorPage() {
             ))}
           </ul>
         </section>
+
+        <ReferenceList
+          items={referencesForSector(sector.slug)}
+          title={isAr ? 'مشاريع نفّذناها في هذا القطاع' : 'Projects we have delivered in this sector'}
+        />
 
         {/* FAQ */}
         <section>

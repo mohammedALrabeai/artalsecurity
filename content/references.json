@@ -1,0 +1,450 @@
+{
+  "note": "مصدر البيانات: سجل مراجع مشاريع الحراسة لدى مجموعة أرتال (2024). contractor فارغ = تعاقد مباشر مع المالك. end = \"present\" للمشاريع المستمرة وقت آخر تحديث للسجل.",
+  "items": [
+    {
+      "order": 1,
+      "projectEn": "SIPCHEM Jubail Plant",
+      "projectAr": "مصنع سبكيم بالجبيل",
+      "ownerEn": "SIPCHEM",
+      "ownerAr": "سبكيم",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2014,
+      "end": "2020",
+      "sectors": [
+        "industrial"
+      ],
+      "city": "jubail"
+    },
+    {
+      "order": 2,
+      "projectEn": "National Metal Manufacturing & Casting Co. (Maadaniyah)",
+      "projectAr": "الشركة الوطنية لتصنيع وسباكة المعادن (معدنية)",
+      "ownerEn": "TASNEE",
+      "ownerAr": "التصنيع",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2014,
+      "end": "present",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 3,
+      "projectEn": "Saudi Advanced Technologies (WAHAJ)",
+      "projectAr": "الشركة السعودية للتقنيات المتقدمة (وهج)",
+      "ownerEn": "WAHAJ (SIPCHEM)",
+      "ownerAr": "وهج (سبكيم)",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2015,
+      "end": "2018",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 4,
+      "projectEn": "Dhurma Power Plant 13",
+      "projectAr": "محطة ضرماء لتوليد الكهرباء 13",
+      "ownerEn": "Saudi Electricity Co.",
+      "ownerAr": "الشركة السعودية للكهرباء",
+      "contractorEn": "SAMCON",
+      "contractorAr": "سامكون (SAMCON)",
+      "start": 2016,
+      "end": "2018",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 5,
+      "projectEn": "SIPCHEM Research & Development Center",
+      "projectAr": "مركز سبكيم للأبحاث والتطوير",
+      "ownerEn": "SIPCHEM",
+      "ownerAr": "سبكيم",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2017,
+      "end": "2020",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 6,
+      "projectEn": "SA'AD Aramco Pump Station 35",
+      "projectAr": "محطة الضخ 35 — أرامكو (SA'AD)",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "SAMCON",
+      "contractorAr": "سامكون (SAMCON)",
+      "start": 2017,
+      "end": "2018",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 7,
+      "projectEn": "Rowad National Plastic",
+      "projectAr": "رواد الوطنية للبلاستيك",
+      "ownerEn": "TASNEE",
+      "ownerAr": "التصنيع",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2017,
+      "end": "2019",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 8,
+      "projectEn": "Fadhili Gas Plant",
+      "projectAr": "معمل غاز الفاضلي",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "NSH",
+      "contractorAr": "NSH",
+      "start": 2018,
+      "end": "2021",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 9,
+      "projectEn": "Ammonia 3 Project — construction-phase security",
+      "projectAr": "مشروع الأمونيا 3 — حراسة مرحلة الإنشاء",
+      "ownerEn": "Ma'aden",
+      "ownerAr": "معادن",
+      "contractorEn": "Daelim",
+      "contractorAr": "دايلم (Daelim)",
+      "start": 2019,
+      "end": "2022",
+      "sectors": [
+        "industrial",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 10,
+      "projectEn": "Ammonia 3 Project — construction-phase security",
+      "projectAr": "مشروع الأمونيا 3 — حراسة مرحلة الإنشاء",
+      "ownerEn": "Ma'aden",
+      "ownerAr": "معادن",
+      "contractorEn": "GAC",
+      "contractorAr": "GAC",
+      "start": 2019,
+      "end": "2022",
+      "sectors": [
+        "industrial",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 11,
+      "projectEn": "King Salman Global Maritime Industries Complex",
+      "projectAr": "مجمع الملك سلمان العالمي للصناعات البحرية",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "Al-Tamimi",
+      "contractorAr": "التميمي",
+      "start": 2019,
+      "end": "present",
+      "sectors": [
+        "construction-projects",
+        "industrial"
+      ]
+    },
+    {
+      "order": 12,
+      "projectEn": "Aramco Onshore Maintain Potential Program (SAOMPP)",
+      "projectAr": "برنامج أرامكو للحفاظ على الطاقة الإنتاجية البرية (SAOMPP)",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "CPP",
+      "contractorAr": "CPP",
+      "start": 2019,
+      "end": "2021",
+      "sectors": [
+        "government-vital"
+      ]
+    },
+    {
+      "order": 13,
+      "projectEn": "Aramco Onshore Maintain Potential Program (SAOMPP)",
+      "projectAr": "برنامج أرامكو للحفاظ على الطاقة الإنتاجية البرية (SAOMPP)",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "NSH",
+      "contractorAr": "NSH",
+      "start": 2019,
+      "end": "present",
+      "sectors": [
+        "government-vital"
+      ]
+    },
+    {
+      "order": 14,
+      "projectEn": "Ras Tanura Clean Fuel Project",
+      "projectAr": "مشروع الوقود النظيف برأس تنورة",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "NSH",
+      "contractorAr": "NSH",
+      "start": 2019,
+      "end": "2022",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 15,
+      "projectEn": "Haradh & Hawiyah Gas Compression Project",
+      "projectAr": "مشروع ضغط الغاز في حرض والحوية",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "Gulf & Asia Co.",
+      "contractorAr": "الخليج وآسيا (Gulf & Asia)",
+      "start": 2019,
+      "end": "present",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 16,
+      "projectEn": "Basic Chemical Industries",
+      "projectAr": "الصناعات الكيميائية الأساسية",
+      "ownerEn": "Basic Chemical Industries",
+      "ownerAr": "الصناعات الكيميائية الأساسية",
+      "contractorEn": "NSH",
+      "contractorAr": "NSH",
+      "start": 2019,
+      "end": "2022",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 17,
+      "projectEn": "Abqaiq Swing Way Project",
+      "projectAr": "مشروع Swing Way في بقيق",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "Gulf & Asia Co.",
+      "contractorAr": "الخليج وآسيا (Gulf & Asia)",
+      "start": 2019,
+      "end": "2020",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 18,
+      "projectEn": "NEOM Community One",
+      "projectAr": "مجتمع نيوم الأول (Community One)",
+      "ownerEn": "NEOM",
+      "ownerAr": "نيوم",
+      "contractorEn": "Al-Tamimi Global",
+      "contractorAr": "التميمي العالمية",
+      "start": 2019,
+      "end": "2022",
+      "sectors": [
+        "construction-projects",
+        "commercial-residential"
+      ]
+    },
+    {
+      "order": 19,
+      "projectEn": "Crowne Plaza — Riyadh Digital City",
+      "projectAr": "فندق كراون بلازا — الرياض الرقمية",
+      "ownerEn": "Riyadh Digital City",
+      "ownerAr": "الرياض الرقمية",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2019,
+      "end": "present",
+      "sectors": [
+        "commercial-residential"
+      ],
+      "city": "riyadh"
+    },
+    {
+      "order": 20,
+      "projectEn": "2020 G20 Riyadh Summit",
+      "projectAr": "قمة مجموعة العشرين بالرياض 2020",
+      "ownerEn": "Crowne Plaza RDC Convention Center",
+      "ownerAr": "مركز مؤتمرات كراون بلازا — الرياض الرقمية",
+      "contractorEn": "",
+      "contractorAr": "",
+      "start": 2020,
+      "end": "2020",
+      "sectors": [
+        "commercial-residential",
+        "government-vital"
+      ],
+      "city": "riyadh"
+    },
+    {
+      "order": 21,
+      "projectEn": "Marjan Oil Field Development",
+      "projectAr": "تطوير حقل مرجان النفطي",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "GAC",
+      "contractorAr": "GAC",
+      "start": 2020,
+      "end": "present",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 22,
+      "projectEn": "Al Khafji Housing Complex",
+      "projectAr": "مجمع الخفجي السكني",
+      "ownerEn": "Ministry of Housing",
+      "ownerAr": "وزارة الإسكان",
+      "contractorEn": "ABR Contracting",
+      "contractorAr": "ABR للمقاولات",
+      "start": 2020,
+      "end": "2021",
+      "sectors": [
+        "construction-projects",
+        "commercial-residential"
+      ]
+    },
+    {
+      "order": 23,
+      "projectEn": "Jubail-3A Independent Water Project",
+      "projectAr": "مشروع الجبيل 3أ المستقل للمياه",
+      "ownerEn": "Saline Water Conversion Corporation (SWCC)",
+      "ownerAr": "المؤسسة العامة لتحلية المياه المالحة",
+      "contractorEn": "Shandong Tiejun Electric Power Engineering Co.",
+      "contractorAr": "شاندونغ تيجون للطاقة الكهربائية",
+      "start": 2020,
+      "end": "present",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ],
+      "city": "jubail"
+    },
+    {
+      "order": 24,
+      "projectEn": "Marjan Oil Field Development",
+      "projectAr": "تطوير حقل مرجان النفطي",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "Saipem-NSH",
+      "contractorAr": "سايبم – NSH",
+      "start": 2021,
+      "end": "present",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 25,
+      "projectEn": "Berri Drilling Island Project",
+      "projectAr": "مشروع جزيرة الحفر في حقل بري",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "China Harbour Engineering",
+      "contractorAr": "تشاينا هاربر للهندسة",
+      "start": 2021,
+      "end": "2022",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ]
+    },
+    {
+      "order": 26,
+      "projectEn": "Red Sea Public Utility Assets & Infrastructure PPP Project",
+      "projectAr": "مشروع المرافق والبنية التحتية العامة للبحر الأحمر (شراكة PPP)",
+      "ownerEn": "Red Sea Development Co. (PIF)",
+      "ownerAr": "شركة البحر الأحمر للتطوير (صندوق الاستثمارات العامة)",
+      "contractorEn": "Shandong Tiejun Electric Power Engineering Co.",
+      "contractorAr": "شاندونغ تيجون للطاقة الكهربائية",
+      "start": 2021,
+      "end": "2022",
+      "sectors": [
+        "construction-projects",
+        "government-vital"
+      ]
+    },
+    {
+      "order": 27,
+      "projectEn": "NEOM Community One",
+      "projectAr": "مجتمع نيوم الأول (Community One)",
+      "ownerEn": "NEOM",
+      "ownerAr": "نيوم",
+      "contractorEn": "Al-Tamimi Global",
+      "contractorAr": "التميمي العالمية",
+      "start": 2021,
+      "end": "present",
+      "sectors": [
+        "construction-projects",
+        "commercial-residential"
+      ]
+    },
+    {
+      "order": 28,
+      "projectEn": "Ammonia 3 Plant — plant security operation",
+      "projectAr": "مصنع الأمونيا 3 — تشغيل الحراسة الأمنية للمصنع",
+      "ownerEn": "Ma'aden",
+      "ownerAr": "معادن",
+      "contractorEn": "Jacobs Zate",
+      "contractorAr": "جاكوبس زاتي (Jacobs ZATE)",
+      "start": 2022,
+      "end": "present",
+      "sectors": [
+        "industrial"
+      ]
+    },
+    {
+      "order": 29,
+      "projectEn": "AMAALA Triple Bay Project",
+      "projectAr": "مشروع أمالا — Triple Bay",
+      "ownerEn": "NEOM",
+      "ownerAr": "نيوم",
+      "contractorEn": "Al-Tamimi Global",
+      "contractorAr": "التميمي العالمية",
+      "start": 2022,
+      "end": "present",
+      "sectors": [
+        "construction-projects",
+        "commercial-residential"
+      ]
+    },
+    {
+      "order": 30,
+      "projectEn": "North Jeddah Bulk Restoration Plant Project",
+      "projectAr": "مشروع إعادة تأهيل معمل التوزيع بشمال جدة",
+      "ownerEn": "Saudi Aramco",
+      "ownerAr": "أرامكو السعودية",
+      "contractorEn": "GAC",
+      "contractorAr": "GAC",
+      "start": 2022,
+      "end": "present",
+      "sectors": [
+        "government-vital",
+        "construction-projects"
+      ],
+      "city": "jeddah"
+    }
+  ]
+}

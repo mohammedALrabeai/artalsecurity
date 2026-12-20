@@ -216,6 +216,33 @@ collections:
             fields:
               - { name: youtubeId, label: "معرّف فيديو يوتيوب (اتركه فارغاً لإخفاء القسم)", widget: string, required: false, default: "" }
 
+  # ───────── سجل مراجع المشاريع (صفحة /projects + الرئيسية + القطاعات/المدن) ─────────
+  - name: references
+    label: "سجل المشاريع والعملاء / Project References"
+    files:
+      - name: references
+        label: "سجل المشاريع"
+        file: "content/references.json"
+        fields:
+          - { name: note, label: "ملاحظة المصدر (داخلية)", widget: text, required: false }
+          - name: items
+            label: "المشاريع"
+            label_singular: "مشروع"
+            widget: list
+            summary: "{{fields.order}}. {{fields.projectAr}} — {{fields.ownerAr}}"
+            fields:
+              - { name: order, label: "الترتيب", widget: number, value_type: int }
+              - { name: projectAr, label: "اسم المشروع (عربي)", widget: string }
+              - { name: projectEn, label: "Project name (English)", widget: string }
+              - { name: ownerAr, label: "الجهة المالكة (عربي)", widget: string }
+              - { name: ownerEn, label: "Owner (English)", widget: string }
+              - { name: contractorAr, label: "المقاول الرئيسي (عربي) — اتركه فارغاً للتعاقد المباشر", widget: string, required: false, default: "" }
+              - { name: contractorEn, label: "Main contractor (English) — empty = direct contract", widget: string, required: false, default: "" }
+              - { name: start, label: "سنة البداية", widget: number, value_type: int }
+              - { name: end, label: "سنة الانتهاء أو present للمستمر", widget: string }
+              - { name: sectors, label: "القطاعات", widget: select, multiple: true, options: ["industrial", "commercial-residential", "construction-projects", "government-vital"] }
+              - { name: city, label: "المدينة (slug اختياري مثل jubail)", widget: string, required: false }
+
   # ───────── آراء العملاء ─────────
   - name: testimonials
     label: "آراء العملاء / Testimonials"

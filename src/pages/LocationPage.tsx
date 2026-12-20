@@ -5,6 +5,8 @@ import { QuoteButton } from '../components/QuoteButton';
 import { useLanguage, useLocalePath } from '../context/LanguageContext';
 import { CITIES } from '../data/cities';
 import { SECTORS } from '../data/sectors';
+import { referencesForCity } from '../data/references';
+import { ReferenceList } from '../components/ReferenceList';
 
 const SITE = 'https://artalsecurity.com';
 
@@ -181,6 +183,11 @@ export function LocationPage() {
             </div>
           </section>
         )}
+
+        <ReferenceList
+          items={referencesForCity(city.slug)}
+          title={isAr ? `مشاريع نفّذناها في ${c.name}` : `Projects we have delivered in ${c.name}`}
+        />
 
         {/* FAQ */}
         <section>

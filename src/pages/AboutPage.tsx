@@ -7,6 +7,8 @@ import { useLanguage, useLocalePath } from '../context/LanguageContext';
 import { SECTORS } from '../data/sectors';
 import { SERVICES } from '../data/services';
 import { STATS } from '../data/settings';
+import { REFERENCES, isDirect } from '../data/references';
+import { ReferenceList } from '../components/ReferenceList';
 
 const SITE = 'https://artalsecurity.com';
 
@@ -198,6 +200,11 @@ export function AboutPage() {
             <p className="text-gray-600 leading-relaxed">{t('mission.description')}</p>
           </div>
         </section>
+
+        <ReferenceList
+          items={REFERENCES.filter(isDirect)}
+          title={isAr ? 'مشاريع تعاقدنا عليها مباشرة مع المالك' : 'Projects contracted directly with the owner'}
+        />
 
         {/* Expertise */}
         <section>

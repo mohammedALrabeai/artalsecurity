@@ -11,6 +11,7 @@ import { SecurityDepartmentSection } from '../components/SecurityDepartmentSecti
 import { OperationsControlSection } from '../components/OperationsControlSection';
 import { ServicesSection } from '../components/ServicesSection';
 import { ProjectsSection } from '../components/ProjectsSection';
+import { ClientsSection } from '../components/ClientsSection';
 import { StatsSection } from '../components/StatsSection';
 import { CertificatesSection } from '../components/CertificatesSection';
 import { MaintenanceSection } from '../components/MaintenanceSection';
@@ -55,6 +56,7 @@ export function HomePage() {
       <SecurityDepartmentSection />
       <OperationsControlSection />
       <ServicesSection />
+      <ClientsSection />
       <ProjectsSection />
       <StatsSection />
       <CertificatesSection />

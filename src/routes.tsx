@@ -4,6 +4,7 @@ import { HomePage } from './pages/HomePage';
 import { CareersPage } from './pages/CareersPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
+import { ProjectsPage } from './pages/ProjectsPage';
 import { SectorPage } from './pages/SectorPage';
 import { SectorsIndexPage } from './pages/SectorsIndexPage';
 import { LocationPage } from './pages/LocationPage';
@@ -34,6 +35,7 @@ export const routes: RouteRecord[] = [
       { path: 'careers', id: 'en-careers', Component: CareersPage },
       { path: 'about', id: 'en-about', Component: AboutPage },
       { path: 'contact', id: 'en-contact', Component: ContactPage },
+      { path: 'projects', id: 'en-projects', Component: ProjectsPage },
       { path: 'services', id: 'en-services-index', Component: ServicesIndexPage },
       {
         path: 'services/:slug',
@@ -72,6 +74,7 @@ export const routes: RouteRecord[] = [
       { path: 'careers', id: 'ar-careers', Component: CareersPage },
       { path: 'about', id: 'ar-about', Component: AboutPage },
       { path: 'contact', id: 'ar-contact', Component: ContactPage },
+      { path: 'projects', id: 'ar-projects', Component: ProjectsPage },
       { path: 'services', id: 'ar-services-index', Component: ServicesIndexPage },
       {
         path: 'services/:slug',
