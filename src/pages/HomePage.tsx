@@ -30,12 +30,12 @@ export function HomePage() {
         title={
           isAr
             ? 'شركة حراسات أمنية في السعودية — مرخّصة (361) | أرتال الموحدة'
-            : 'Security Guarding Company in Saudi Arabia — Licensed (No. 361) | Artal'
+            : 'Security Guarding Company in Saudi Arabia | Artal Security'
         }
         description={
           isAr
-            ? 'أرتال الموحدة شركة حراسات أمنية مرخّصة من وزارة الداخلية (ترخيص 361). نؤمّن المنشآت الصناعية والتجارية والمشاريع والجهات الحكومية في كل مناطق المملكة بكوادر مدرّبة وعمليات على مدار الساعة. اطلب عرض سعر الآن.'
-            : 'Artal Unified is a licensed security guarding company (Ministry of Interior No. 361). We secure industrial, commercial, construction and government facilities across Saudi Arabia with trained personnel and 24/7 operations. Request a quote today.'
+            ? 'أرتال الموحدة شركة حراسات أمنية مرخّصة (361) تؤمّن المصانع والمنشآت التجارية والمشاريع والجهات الحكومية في كل مناطق المملكة على مدار الساعة. اطلب عرض سعر.'
+            : 'HCIS-licensed (No. 361) security guarding company securing industrial plants, oil & gas, construction and government sites across Saudi Arabia, 24/7.'
         }
         keywords={
           isAr

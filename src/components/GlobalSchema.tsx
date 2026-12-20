@@ -14,13 +14,13 @@ const ORGANIZATION = {
   '@type': ['Organization', 'SecurityService', 'LocalBusiness'],
   '@id': `${SITE}/#organization`,
   name: 'Artal Unified Security Services Co.',
-  alternateName: 'شركة أرتال الموحدة للحراسات الأمنية',
+  alternateName: ['شركة أرتال الموحدة للحراسات الأمنية', 'شركة أرتال الموحدة للحراسات الأمنية المدنية الخاصة', 'Artal Security'],
   url: SITE,
   logo: `${SITE}/images/logo.png`,
   image: `${SITE}/images/artal_security3.jpg`,
   slogan: 'Protecting lives, property and facilities across Saudi Arabia',
   description:
-    'Licensed private security guarding company in Saudi Arabia (Ministry of Interior — High Authority for Industrial Security, License No. 361), serving industrial, commercial, construction and government facilities.',
+    'Licensed private security guarding company in Saudi Arabia (Ministry of Interior — High Commission for Industrial Security (HCIS), License No. 361), serving industrial, commercial, construction and government facilities.',
   telephone: '+966133449993',
   email: 'info@artalgroup.net',
   contactPoint: [
@@ -47,7 +47,12 @@ const ORGANIZATION = {
   hasCredential: {
     '@type': 'EducationalOccupationalCredential',
     credentialCategory: 'license',
-    name: 'Ministry of Interior — High Authority for Industrial Security, License No. 361',
+    name: 'Ministry of Interior — High Commission for Industrial Security (HCIS), License No. 361',
+    recognizedBy: {
+      '@type': 'GovernmentOrganization',
+      name: 'High Commission for Industrial Security (HCIS)',
+      alternateName: 'الهيئة العليا للأمن الصناعي',
+    },
   },
   knowsAbout: [
     'Security guarding',

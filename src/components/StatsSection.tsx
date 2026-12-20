@@ -27,7 +27,8 @@ export function StatsSection() {
   }, []);
 
   const AnimatedNumber = ({ end, duration = 2000, suffix = '', prefix = '' }: { end: number; duration?: number; suffix?: string; prefix?: string }) => {
-    const [count, setCount] = useState(0);
+    // القيمة النهائية في HTML المُصيَّر مسبقاً (لجوجل والـ AI) — العدّ يبدأ من الصفر في المتصفح فقط
+  const [count, setCount] = useState(end);
 
     useEffect(() => {
       if (!isVisible) return;

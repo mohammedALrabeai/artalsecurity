@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ShieldCheck, Building2, Phone, ArrowLeft } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { QuoteButton } from '../components/QuoteButton';
+import { ReferenceTable } from '../components/ReferenceTable';
 import { useLanguage, useLocalePath } from '../context/LanguageContext';
 import { SECTORS } from '../data/sectors';
 import { REFERENCES, owners, period, isDirect, referencesForSector, FIRST_YEAR } from '../data/references';
@@ -28,11 +29,11 @@ export function ProjectsPage() {
   const directCount = REFERENCES.filter(isDirect).length;
 
   const title = isAr
-    ? 'مشاريعنا وعملاؤنا — حراسة مشاريع أرامكو وسبكيم ومعادن ونيوم | أرتال'
-    : 'Projects & Clients — Security for Aramco, SIPCHEM, Ma\'aden & NEOM Projects | Artal';
+    ? 'مشاريعنا وعملاؤنا — أرامكو وسبكيم ومعادن ونيوم | أرتال'
+    : 'Security Projects for Aramco, SIPCHEM, Ma\'aden & NEOM | Artal';
   const description = isAr
-    ? `سجل مشاريع الحراسة الأمنية لأرتال الموحدة منذ ${FIRST_YEAR}: ${REFERENCES.length} مشروعاً لجهات مثل أرامكو السعودية وسبكيم والتصنيع ومعادن ونيوم والشركة السعودية للكهرباء، مباشرة أو عبر المقاولين الرئيسيين.`
-    : `Artal Unified's security project record since ${FIRST_YEAR}: ${REFERENCES.length} projects for owners such as Saudi Aramco, SIPCHEM, TASNEE, Ma'aden, NEOM and Saudi Electricity, directly or via main contractors.`;
+    ? `${REFERENCES.length} مشروع حراسة أمنية منذ ${FIRST_YEAR} لجهات مثل أرامكو وسبكيم والتصنيع ومعادن ونيوم والكهرباء، مباشرة أو عبر المقاولين الرئيسيين.`
+    : `${REFERENCES.length} security guarding projects since ${FIRST_YEAR} for Saudi Aramco, SIPCHEM, TASNEE, Ma'aden, NEOM and SEC — direct or via EPC main contractors.`;
 
   const jsonLd = [
     {
@@ -87,7 +88,7 @@ export function ProjectsPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
+              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Commission for Industrial Security (HCIS) — License No. 361'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">
@@ -151,40 +152,7 @@ export function ProjectsPage() {
               ? 'المشروع، والجهة المالكة، وطريقة التعاقد (مباشر أو عبر المقاول الرئيسي)، وفترة تقديم الخدمة.'
               : 'Project, owner, contract route (direct or via the main contractor) and service period.'}
           </p>
-          <div className="overflow-x-auto bg-white border border-gray-200 rounded-2xl shadow-sm">
-            <table className="w-full text-sm">
-              <thead className="bg-[#0B1F3A] text-white">
-                <tr>
-                  <th className="p-4 text-start font-semibold">#</th>
-                  <th className="p-4 text-start font-semibold">{isAr ? 'المشروع' : 'Project'}</th>
-                  <th className="p-4 text-start font-semibold">{isAr ? 'الجهة المالكة' : 'Owner'}</th>
-                  <th className="p-4 text-start font-semibold">{isAr ? 'المقاول الرئيسي' : 'Main contractor'}</th>
-                  <th className="p-4 text-start font-semibold">{isAr ? 'الفترة' : 'Period'}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {REFERENCES.map((r, i) => (
-                  <tr key={r.order} className="border-b border-gray-200">
-                    <td className="p-4 text-gray-500">{i + 1}</td>
-                    <td className="p-4 font-semibold text-[#0B1F3A]">{isAr ? r.projectAr : r.projectEn}</td>
-                    <td className="p-4 text-gray-700">{isAr ? r.ownerAr : r.ownerEn}</td>
-                    <td className="p-4 text-gray-700">
-                      {isDirect(r) ? (
-                        <span className="text-[#B78B4E] font-semibold">{isAr ? 'أرتال (مباشر)' : 'Artal (direct)'}</span>
-                      ) : isAr ? (
-                        r.contractorAr
-                      ) : (
-                        r.contractorEn
-                      )}
-                    </td>
-                    <td className="p-4 text-gray-700 whitespace-nowrap" dir="ltr">
-                      {period(r, isAr)}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ReferenceTable items={REFERENCES} />
           <p className="text-sm text-gray-500 mt-3">
             {isAr
               ? 'المصدر: سجل مراجع مشاريع الحراسة لدى مجموعة أرتال. «مستمر» تعني أن الخدمة كانت قائمة وقت آخر تحديث للسجل.'
@@ -216,6 +184,21 @@ export function ProjectsPage() {
               );
             })}
           </div>
+        </section>
+
+        <section className="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+          <h2 className="text-2xl font-bold text-[#0B1F3A] mb-3">
+            {isAr ? 'أنتم مقاول رئيسي (EPC)؟' : 'Are you an EPC main contractor?'}
+          </h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            {isAr
+              ? 'معظم مشاريعنا نُفّذت مقاولاً من الباطن عبر مقاولين رئيسيين في مشاريع أرامكو ومعادن ونيوم. تعرّفوا على طريقة عملنا معكم.'
+              : "Most of our projects were delivered as a subcontractor to main contractors on Aramco, Ma'aden and NEOM projects. See how we work with you."}
+          </p>
+          <Link to={localePath('/epc-contractors')} className="inline-flex items-center gap-2 text-[#B78B4E] font-semibold hover:underline">
+            {isAr ? 'الحراسة الأمنية لمقاولي المشاريع' : 'Security for EPC contractors'}
+            <ArrowLeft className={`w-4 h-4 ${isAr ? '' : 'rotate-180'}`} />
+          </Link>
         </section>
 
         {/* CTA */}

@@ -16,7 +16,7 @@ export function TrustBadges() {
     {
       icon: Award,
       title: language === 'ar' ? 'أمن صناعي' : 'Industrial Security',
-      desc: language === 'ar' ? 'الهيئة العليا للأمن الصناعي' : 'High Authority for Industrial Security',
+      desc: language === 'ar' ? 'الهيئة العليا للأمن الصناعي' : 'High Commission for Industrial Security (HCIS)',
       color: 'from-blue-500 to-blue-600',
     },
     {

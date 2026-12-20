@@ -60,7 +60,7 @@ export function ArticlePage() {
 
   return (
     <>
-      <SEO title={`${c.title} | ${isAr ? 'مدوّنة أرتال' : 'Artal Blog'}`} description={c.description} keywords={article.keywords} path={path} jsonLd={jsonLd} />
+      <SEO title={c.seoTitle || `${c.title} | ${isAr ? 'مدوّنة أرتال' : 'Artal Blog'}`} description={c.description} keywords={article.keywords} path={path} jsonLd={jsonLd} />
 
       <section className="bg-[#0B1F3A] text-white pt-32 pb-14">
         <div className="max-w-3xl mx-auto px-6">

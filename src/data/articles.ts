@@ -6,6 +6,7 @@
 
 export interface ArticleLocale {
   title: string; // العنوان (H1 + meta title)
+  seoTitle?: string; // عنوان نتائج البحث (اختياري، ≤ 60 حرفاً) — وإلا: title | مدوّنة أرتال
   description: string; // وصف الميتا (~155 حرفاً)
   excerpt: string; // ملخّص في البطاقة
   body: string; // Markdown

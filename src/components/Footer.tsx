@@ -19,6 +19,7 @@ export function Footer() {
     company: [
       { label: t('footer.about'), href: '/about', type: 'route' },
       { label: language === 'ar' ? 'مشاريعنا وعملاؤنا' : 'Projects & Clients', href: '/projects', type: 'route' },
+      { label: language === 'ar' ? 'لمقاولي المشاريع (EPC)' : 'For EPC Contractors', href: '/epc-contractors', type: 'route' },
       { label: language === 'ar' ? 'اطلب عرض سعر' : 'Request a Quote', href: '/contact', type: 'route' },
       { label: t('footer.vision'), href: '#vision', type: 'anchor' },
       { label: t('footer.experience'), href: '#experience', type: 'anchor' },

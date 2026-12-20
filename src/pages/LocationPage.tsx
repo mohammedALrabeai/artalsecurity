@@ -41,7 +41,7 @@ export function LocationPage() {
   const heading = isAr ? `شركة حراسات أمنية في ${c.name}` : `Security Guarding Company in ${c.name}`;
   const introFallback = isAr
     ? `توفّر شركة أرتال الموحدة للحراسات الأمنية — المرخّصة من الهيئة العليا للأمن الصناعي (رقم 361) — خدمات حراسة أمنية احترافية في ${c.name} ضمن ${c.region}. ${c.blurb} نخدم المنشآت الصناعية والتجارية والسكنية والحكومية بكوادر مدرّبة وعمليات على مدار الساعة.`
-    : `Artal Unified Security Services — licensed by the High Authority for Industrial Security (No. 361) — provides professional security guarding in ${c.name}, ${c.region}. ${c.blurb} We secure industrial, commercial, residential and government facilities with trained personnel and 24/7 operations.`;
+    : `Artal Unified Security Services — licensed by the High Commission for Industrial Security (HCIS), License No. 361 — provides professional security guarding in ${c.name}, ${c.region}. ${c.blurb} We secure industrial, commercial, residential and government facilities with trained personnel and 24/7 operations.`;
   const intro = c.intro || introFallback;
   const sectorTypes = c.sectors ?? [];
   const districts = city.districts ?? [];
@@ -114,7 +114,7 @@ export function LocationPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص رقم 361 — الهيئة العليا للأمن الصناعي' : 'License No. 361 — High Authority for Industrial Security'}
+              {isAr ? 'ترخيص رقم 361 — الهيئة العليا للأمن الصناعي' : 'License No. 361 — High Commission for Industrial Security (HCIS)'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">{heading}</h1>

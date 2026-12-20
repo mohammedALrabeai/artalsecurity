@@ -73,7 +73,7 @@ export function ServicePage() {
           </nav>
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
-            <span className="text-[#B78B4E] font-semibold">{isAr ? 'ترخيص رقم 361 — الهيئة العليا للأمن الصناعي' : 'License No. 361 — High Authority for Industrial Security'}</span>
+            <span className="text-[#B78B4E] font-semibold">{isAr ? 'ترخيص رقم 361 — الهيئة العليا للأمن الصناعي' : 'License No. 361 — High Commission for Industrial Security (HCIS)'}</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">{c.heading}</h1>
           <p className="text-gray-200 text-lg max-w-3xl leading-relaxed">{c.intro}</p>

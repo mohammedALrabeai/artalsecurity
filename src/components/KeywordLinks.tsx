@@ -18,6 +18,8 @@ const KEYWORDS: { ar: string; en: string; path: string }[] = [
 
   { ar: 'مشاريع حراسة أمنية منفذة', en: 'Completed security projects', path: '/projects' },
   { ar: 'حراسة مشاريع أرامكو', en: 'Security for Aramco projects', path: '/projects' },
+  { ar: 'مقاول حراسة من الباطن للمشاريع', en: 'Security subcontractor for EPC contractors', path: '/epc-contractors' },
+  { ar: 'شركة حراسات مرخصة من الهيئة العليا للأمن الصناعي', en: 'HCIS licensed security company', path: '/about' },
 
   // صناعي
   { ar: 'حراسات أمنية صناعية', en: 'Industrial security guarding', path: '/sectors/industrial' },

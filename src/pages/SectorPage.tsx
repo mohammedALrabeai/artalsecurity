@@ -99,7 +99,7 @@ export function SectorPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
+              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Commission for Industrial Security (HCIS) — License No. 361'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">{c.heading}</h1>
@@ -168,6 +168,15 @@ export function SectorPage() {
             ))}
           </ul>
         </section>
+
+        {sector.slug === 'construction-projects' && (
+          <p className="text-gray-700">
+            {isAr ? 'مقاول رئيسي (EPC)؟ ' : 'An EPC main contractor? '}
+            <Link to={localePath('/epc-contractors')} className="text-[#B78B4E] font-semibold hover:underline">
+              {isAr ? 'تعرّف على خدماتنا لمقاولي المشاريع' : 'See our security services for EPC contractors'}
+            </Link>
+          </p>
+        )}
 
         <ReferenceList
           items={referencesForSector(sector.slug)}

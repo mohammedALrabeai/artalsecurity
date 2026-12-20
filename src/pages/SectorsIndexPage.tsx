@@ -18,7 +18,7 @@ export function SectorsIndexPage() {
     : 'Security Sectors We Serve | Artal Security';
   const description = isAr
     ? 'حلول حراسة أمنية متخصصة لكل قطاع: المصانع والمنشآت الصناعية، المجمعات التجارية والسكنية، المشاريع والإنشاءات، والمنشآت الحكومية والحيوية في جميع مناطق المملكة.'
-    : 'Specialized security guarding for every sector: industrial facilities, commercial & residential, construction projects, and government & vital facilities across Saudi Arabia.';
+    : 'Specialized security guarding for industrial plants, commercial & residential sites, construction projects and government facilities across Saudi Arabia.';
 
   const jsonLd = [
     {
@@ -56,7 +56,7 @@ export function SectorsIndexPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
+              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Commission for Industrial Security (HCIS) — License No. 361'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">

@@ -31,10 +31,10 @@ export function AboutPage() {
 
   const title = isAr
     ? 'من نحن — أرتال الموحدة للحراسات الأمنية (ترخيص 361)'
-    : 'About Us — Artal Unified Security Services (License No. 361)';
+    : 'About Artal Unified Security Services | HCIS License 361';
   const description = isAr
-    ? 'تعرّف على شركة أرتال الموحدة للحراسات الأمنية المدنية الخاصة: مرخّصة من وزارة الداخلية — الهيئة العليا للأمن الصناعي (361)، مقرها الجبيل، وتؤمّن المنشآت الصناعية والتجارية والحكومية في كل مناطق المملكة.'
-    : 'Meet Artal Unified Security Services Co.: licensed by the Ministry of Interior — High Authority for Industrial Security (No. 361), headquartered in Jubail, securing industrial, commercial and government facilities across Saudi Arabia.';
+    ? 'شركة أرتال الموحدة للحراسات الأمنية: مرخّصة من الهيئة العليا للأمن الصناعي (361)، مقرها الجبيل، وتؤمّن المنشآت الصناعية والتجارية والحكومية في المملكة.'
+    : 'Artal Unified Security Services Co.: HCIS-licensed (No. 361), headquartered in Jubail, securing industrial, commercial and government facilities across Saudi Arabia.';
 
   const jsonLd = [
     {
@@ -78,7 +78,7 @@ export function AboutPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
+              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Commission for Industrial Security (HCIS) — License No. 361'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">
@@ -150,7 +150,7 @@ export function AboutPage() {
               <dd className="font-semibold text-[#0B1F3A]">
                 {isAr
                   ? 'وزارة الداخلية — الهيئة العليا للأمن الصناعي، ترخيص رقم 361'
-                  : 'Ministry of Interior — High Authority for Industrial Security, License No. 361'}
+                  : 'Ministry of Interior — High Commission for Industrial Security (HCIS), License No. 361'}
               </dd>
             </div>
             <div>

@@ -15,7 +15,8 @@ export function AnimatedCounter({
   prefix = '',
   className = '' 
 }: AnimatedCounterProps) {
-  const [count, setCount] = useState(0);
+  // القيمة النهائية في HTML المُصيَّر مسبقاً (لجوجل والـ AI) — العدّ يبدأ من الصفر في المتصفح فقط
+  const [count, setCount] = useState(end);
   const [hasAnimated, setHasAnimated] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
 

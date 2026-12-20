@@ -21,7 +21,8 @@ function AnimatedCounter({
   suffix?: string;
   duration?: number;
 }) {
-  const [count, setCount] = useState(0);
+  // القيمة النهائية في HTML المُصيَّر مسبقاً (لجوجل والـ AI) — العدّ يبدأ من الصفر في المتصفح فقط
+  const [count, setCount] = useState(end);
 
   useEffect(() => {
     let startTime: number;

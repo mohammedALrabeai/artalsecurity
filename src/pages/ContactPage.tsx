@@ -27,10 +27,10 @@ export function ContactPage() {
 
   const title = isAr
     ? 'اطلب عرض سعر لخدمات الحراسة الأمنية | أرتال الموحدة'
-    : 'Request a Security Guarding Quote | Artal Unified Security';
+    : 'Request a Security Guarding Quote | Artal Security';
   const description = isAr
-    ? 'اطلب عرض سعر لحراسة منشأتك من أرتال الموحدة للحراسات الأمنية (ترخيص 361): حراس أمن مدرّبون للمصانع والمجمعات والمشاريع والجهات الحكومية في كل مناطق المملكة. نرد خلال 24 ساعة.'
-    : 'Request a quote from Artal Unified Security Services (License No. 361): trained security guards for factories, compounds, projects and government facilities across Saudi Arabia. We reply within 24 hours.';
+    ? 'اطلب عرض سعر لحراسة منشأتك من أرتال الموحدة (ترخيص 361): حراس مدرّبون للمصانع والمجمعات والمشاريع والجهات الحكومية. نرد خلال 24 ساعة.'
+    : 'Request a security guarding quote from Artal (HCIS License 361): trained guards for plants, compounds, projects and government sites. Reply within 24 hours.';
 
   const jsonLd = [
     {
@@ -93,7 +93,7 @@ export function ContactPage() {
           <div className="flex items-center gap-3 mb-4">
             <ShieldCheck className="w-9 h-9 text-[#B78B4E]" />
             <span className="text-[#B78B4E] font-semibold">
-              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Authority for Industrial Security — License No. 361'}
+              {isAr ? 'ترخيص الهيئة العليا للأمن الصناعي رقم 361' : 'High Commission for Industrial Security (HCIS) — License No. 361'}
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-5 leading-tight">

@@ -52,3 +52,15 @@ export const referencesForSector = (slug: string) => REFERENCES.filter((r) => r.
 export const referencesForCity = (slug: string) => REFERENCES.filter((r) => r.city === slug);
 
 export const FIRST_YEAR = Math.min(...REFERENCES.map((r) => r.start));
+
+/** المقاولون الرئيسيون الذين عملنا معهم من الباطن، مرتّبين حسب عدد المشاريع */
+export function contractors(): { en: string; ar: string; count: number }[] {
+  const map = new Map<string, { en: string; ar: string; count: number }>();
+  for (const r of REFERENCES) {
+    if (isDirect(r)) continue;
+    const c = map.get(r.contractorEn) ?? { en: r.contractorEn, ar: r.contractorAr, count: 0 };
+    c.count += 1;
+    map.set(r.contractorEn, c);
+  }
+  return [...map.values()].sort((a, b) => b.count - a.count);
+}
