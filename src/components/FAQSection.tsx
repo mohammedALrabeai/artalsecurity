@@ -169,7 +169,7 @@ export function FAQSection() {
                 📞 {language === 'ar' ? 'اتصل بنا' : 'Call Us'}
               </a>
               <a
-                href="https://wa.me/966133449993"
+                href="https://wa.me/966593222287"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-green-500 text-white px-6 py-3 rounded-xl hover:scale-105 transition-transform duration-300 shadow-lg inline-flex items-center gap-2"

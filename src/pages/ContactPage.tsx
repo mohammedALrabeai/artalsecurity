@@ -140,8 +140,8 @@ export function ContactPage() {
                 <MessageCircle className="w-5 h-5 text-[#B78B4E]" />
                 {isAr ? 'واتساب' : 'WhatsApp'}
               </div>
-              <a href="https://wa.me/966133449993" target="_blank" rel="noopener noreferrer" className="block text-gray-700 hover:text-[#B78B4E] transition-colors" dir="ltr">
-                +966 13 344 9993
+              <a href="https://wa.me/966593222287" target="_blank" rel="noopener noreferrer" className="block text-gray-700 hover:text-[#B78B4E] transition-colors" dir="ltr">
+                +966 59 322 2287
               </a>
             </div>
 

@@ -3,7 +3,7 @@ import { FileText, MessageCircle, Phone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { QuoteModal } from './QuoteModal';
 
-const WHATSAPP = 'https://wa.me/966133449993';
+const WHATSAPP = 'https://wa.me/966593222287';
 const PHONE = 'tel:+966133449993';
 
 function track(event: string) {

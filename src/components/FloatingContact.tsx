@@ -11,7 +11,7 @@ export function FloatingContact() {
       icon: MessageCircle,
       label: language === 'ar' ? 'واتساب' : 'WhatsApp',
       value: language === 'ar' ? 'محادثة فورية' : 'Quick Chat',
-      href: 'https://wa.me/966133449993',
+      href: 'https://wa.me/966593222287',
       color: 'from-emerald-500 to-emerald-600',
       hoverColor: 'hover:shadow-emerald-500/50',
       featured: true,

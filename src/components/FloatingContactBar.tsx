@@ -20,7 +20,7 @@ export function FloatingContactBar() {
     {
       icon: MessageCircle,
       label: language === 'ar' ? 'واتساب' : 'WhatsApp',
-      href: 'https://wa.me/966133449993',
+      href: 'https://wa.me/966593222287',
       value: language === 'ar' ? 'محادثة' : 'Chat',
       bgColor: 'bg-gradient-to-br from-green-500 to-green-600',
       hoverShadow: 'hover:shadow-green-500/50',
